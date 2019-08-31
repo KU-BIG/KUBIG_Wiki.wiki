@@ -6,7 +6,7 @@
 
 ## New to KUBIG?
 
-- [Google Cloud Platform Setting Guide]()
+- [Google Cloud Platform Setting Guide](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setting-Guide)
 
 ## Personal
 
@@ -16,5 +16,4 @@
 # KUBIG_Staff 
 - For staff only
 - [link](https://github.com/hyeon95y/KUBIG_Staff)
-
 
