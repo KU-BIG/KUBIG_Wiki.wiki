@@ -1,1 +1,0 @@
-[링크](https://github.com/TeamCrazyPerformance/tcpsite/wiki/Wiki-사용법)
