@@ -6,3 +6,7 @@
 ### GCP 셋업 가이드
 * [1. VM 인스턴트 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
 * [2. Docker 설치, 이미지 내려받기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Setup-Guide)
+
+----
+### Personal
+* [Hyeonwoo Yoo](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Hyeonwoo-Yoo)
