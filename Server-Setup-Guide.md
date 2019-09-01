@@ -15,6 +15,7 @@
     sudo pip3 install xgboost
     sudo pip3 install catboost
     sudo pip3 install lightgbm
+    sudo pip3 install [패키지명]
 
 # 4-1. CPU 빌드
     pip3 install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html
