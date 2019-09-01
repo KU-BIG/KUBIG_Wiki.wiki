@@ -4,7 +4,7 @@
 ## GPU를 사용하지 않는 경우
 - VM 인스턴트를 만들때 GPU 부분을 건너뛰어도 됩니다
 - CUDA, CuDNN 관련된 부분을 건너뛰어도 됩니다
-- **'3. Compute Engine VM 생성'** 까지만 진행하고 다음 가이드로 넘어가시면 됩니다
+- **'3. Compute Engine VM 생성'** 까지만 진행하고 아래 'SSH로 서버 접속'으로 넘어가시면 됩니다
 
 # 2. SSH로 서버 접속
 [생성된 GCP를 SSH로 접속하기](https://ruuci.tistory.com/6)
