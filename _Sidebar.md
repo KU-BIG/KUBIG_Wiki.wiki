@@ -13,4 +13,4 @@
 
 ----
 ### KUBIG_Staff
-* [Staff only](https://github.com/hyeon95y/KUBIG_Staff)
+* [For staff only](https://github.com/hyeon95y/KUBIG_Staff)
