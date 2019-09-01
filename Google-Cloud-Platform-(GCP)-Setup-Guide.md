@@ -12,6 +12,7 @@
 
 ## 접속방법
     ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [id]@[외부ip]
+- ssh키를 생성할때 사용했던 비밀번호를 입력하면 서버에 연결할 수 있습니다
 
 ## 예시
     ssh -L 9999:localhost:9999 -i ~/.ssh/rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
