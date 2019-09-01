@@ -10,6 +10,7 @@
 ----
 ### Personal
 * [Hyeonwoo Yoo](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Hyeonwoo-Yoo)
+* ...
 
 ----
 ### KUBIG_Staff
