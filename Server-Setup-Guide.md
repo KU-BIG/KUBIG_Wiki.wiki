@@ -22,6 +22,14 @@
 
 # 4-2. GPU 빌드
 
+# 5. Jupyter Lab 실행
+    jupyter lab --ip=127.0.0.1 --port=9999 --NotebookApp.token=''
+
+위 명령어 실행 후, 인터넷 브라우저에서 localhost:9999 로 접속
+
+# 6. 파일 전송 및 가져오기
+1) 새로운 터미널 열어 SSH 접속
+
 # Issues
 
 ## Q. 뭔가가 잘 안돌아가요 + 설치하다 빨간 줄을 보았어요
