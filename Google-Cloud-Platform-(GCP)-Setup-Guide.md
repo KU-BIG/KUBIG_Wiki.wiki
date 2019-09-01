@@ -1,5 +1,6 @@
 # 1. VM 인스턴스 만들기
 [[GCP] 구글 클라우드 플랫폼으로 분석 환경 무료로 만들기](https://right1203.github.io/tool/2018/09/30/gcp-datalab/)
+- Ubuntu 18.04 선택
 
 ## GPU를 사용하지 않는 경우
 - VM 인스턴트를 만들때 GPU 부분을 건너뛰어도 됩니다
