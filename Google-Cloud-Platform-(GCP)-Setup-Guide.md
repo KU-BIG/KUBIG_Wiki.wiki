@@ -11,6 +11,7 @@
 # 2. SSH로 서버 접속
 [생성된 GCP를 SSH로 접속하기](https://ruuci.tistory.com/6)
 - 윈도우는 테스트해보지 않았습니다. 누가 해보시고 코멘트 부탁드려요.  
+- window putty 없이 ssh 사용 : https://extrememanual.net/12589
 
 ## 접속방법
     ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [id]@[외부ip]
