@@ -3,7 +3,7 @@
 * [마크다운 작성 가이드](https://github.com/TeamCrazyPerformance/tcpsite/wiki/Wiki-사용법)
 
 ----
-### GCP 셋업 가이드
+### GCP Setup Guide
 * [1. VM 인스턴트 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
 * [2. 패키지 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
 * [3. 파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
