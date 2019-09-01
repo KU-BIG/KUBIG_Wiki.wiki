@@ -3,9 +3,19 @@
 ## a) 로컬에서 서버로 전송
     scp -r [보낼 폴더] [id]@[ip]:[받을 폴더]
 
+예시
+
+    scp -r /local/dir_to_send hyeon95y@12.34.56.789:/server/dir_to_receive
+
+로컬에서 실행
+
 ## b) 서버에서 로컬로 전송
     scp -r [id]@[ip]:[보낼 폴더] [받을 폴더]
 
+예시
 
+    scp -r hyeon95y@12.34.56.789:/server/dir_to_send /local/dir_to_receive
+
+로컬에서 실행
 
 # 2. rsync 이용하여 폴더 동기화
