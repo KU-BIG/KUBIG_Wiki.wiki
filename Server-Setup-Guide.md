@@ -20,6 +20,8 @@
 # 4 GPU Support
 
 ## 4-1 CPU 빌드
+[Pytorch](https://pytorch.org/get-started/locally/)  
+
     pip3 install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html
 
 ## 4-2. GPU 빌드
