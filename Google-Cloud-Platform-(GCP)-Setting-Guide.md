@@ -1,0 +1,1 @@
+[[GCP] 구글 클라우드 플랫폼으로 분석 환경 무료로 만들기](https://right1203.github.io/tool/2018/09/30/gcp-datalab/)
