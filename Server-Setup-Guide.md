@@ -17,10 +17,13 @@
     sudo pip3 install lightgbm
     sudo pip3 install [패키지명]
 
-# 4-1. CPU 빌드
+# 4 GPU Support
+
+## 4-1 CPU 빌드
     pip3 install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html
 
-# 4-2. GPU 빌드
+## 4-2. GPU 빌드
+- 서버 GPU로 세팅해보고 업데이트할게요
 
 # 5. Jupyter Lab 실행
     jupyter lab --ip=127.0.0.1 --port=9999 --NotebookApp.token=''
