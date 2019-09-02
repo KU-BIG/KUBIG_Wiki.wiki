@@ -5,19 +5,21 @@
 [초보를 위한 도커 안내서 - 설치하고 컨테이너 실행하기](https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html)  
 [Pytorch/Tensorflow를 위한 Docker 시작하기](https://www.quantumdl.com/entry/PyTorchTensorflow를-위한-Docker-시작하기)
 
+- 앞의 GCP 세팅을 따라오셨다면 해당 운영체제는 Ubuntu 18.04 입니다
+
 ## a) Docker 설치
 
-### 1) Docker 설치 (Ubuntu 18.04)
+### 1) Ubuntu 18.04
     curl -fsSL https://get.docker.com/ | sudo sh
 
-### 2) Docker 설치 (macOS)
+### 2) macOS
 [Docker 설치 - mac편](https://kamang-it.tistory.com/entry/Docker-설치-Mac편)
 
     brew install docker
 
 [링크](https://docs.docker.com/docker-for-mac/install/)에서 로그인 후 서버 다운로드, 실행
 
-### 3) Docker 설치 (Windows)
+### 3) Windows
 
     인간적으로 여기에다가는 깔지 맙시다
 
