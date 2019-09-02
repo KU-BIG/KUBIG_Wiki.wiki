@@ -74,6 +74,6 @@
     $ sudo pip3 install jupyterlab    
     $ jupyter lab --ip=127.0.0.1 --port=9999 --NotebookApp.token=' '
 
-- passpharase 이후에 ~ 표시는 사용자가 지정하는 값이지만 타이핑할 때 표시되지 않으니 당황하지 마시고 표시된다 생각하며 
+- passphrase 이후에 ~ 표시는 사용자가 지정하는 값이지만 타이핑할 때 표시되지 않으니 당황하지 마시고 표시된다 생각하며 
   입력하시면 됩니다.
 
