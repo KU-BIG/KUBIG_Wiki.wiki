@@ -87,8 +87,8 @@
     Enter passpharase(empty for no passphrase):~     
     Enter same passphrase again:~     
 - 그러면 C\.ssh에 ssh라는 pub 파일이 생성되어있을 것이다. 
-- 생성된 ssh 파일을 메모장으로 읽고 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 ssh 정보 등록. 
-    ssh -i C:\.ssh\ssh [userid]@외부ip
+- 생성된 ssh 파일을 메모장으로 읽고 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 ssh 정보 등록.     
+    ssh -i C:\.ssh\ssh [userid]@외부ip     
 로 접속하면 성공적으로 접속할 수 있다. 이후 과정은 위와 동일하게 진행하면 된다. 
 
 
