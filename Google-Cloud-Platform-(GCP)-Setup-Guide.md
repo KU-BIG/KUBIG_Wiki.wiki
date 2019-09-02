@@ -54,6 +54,7 @@
 
     ssh -L 9999:localhost:9999 -i [ssh키 위치] [id]@[외부ip]
 
+- 위의 링크에서 'Generating SSH Keys' 섹션을 참고하시면 됩니다.
 - ssh키 위치는 아래 예시에서 Enter file in which to save the key에서 입력한 위치입니다.
 - 즉, 예시에서 6번째줄과 같이 하시면 됩니다.
 - [id]에는 괄호를 제외한 채로 구글 이메일 앞의 아이디를 적어주시면 되고 외부ip는 google cloud platform왼쪽 목록의 VM인스턴스 
