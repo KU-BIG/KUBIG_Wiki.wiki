@@ -43,3 +43,36 @@
 [이미지 만들고 배포하기](https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html)
 
 - 팀원을 위해 이미지를 만들어서 배포할수 있습니다
+
+스크립트 생성
+
+    vim Dockerfile
+
+
+스크립트 작성 (예시를 위해 주석을 포함하여 작성하였습니다)
+
+    # 1. Install Ubuntu, pip3
+    FROM        ubuntu:18.04
+    MAINTAINER  hyeon95y@gmail.com
+    RUN         apt-get -y update
+    RUN         apt-get -y install python3-pip
+
+    # 2. Install Jupyter
+    RUN         pip3 install jupyterlab --user
+    RUN         pip3 install jupyter --user
+
+    # 3. Install Packages
+    RUN         pip3 install numpy
+    RUN         pip3 install pandas
+    RUN         pip3 install sklearn
+    RUN         pip3 install matplotlib
+    RUN         pip3 install seaborn
+    RUN         pip3 install GPyOpt
+
+    # 4. Install Packages (CPU Build)
+    RUN         pip3 install xgboost
+    RUN         pip3 install catboost
+    RUN         pip3 install lightgbm
+    RUN         pip3 install 
+
+
