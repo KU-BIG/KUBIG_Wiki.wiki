@@ -13,3 +13,7 @@
     sudo docker run -it pytorch/pytorch
 
 - 시간이 좀 걸립니다. 정상입니다.
+
+실행되고 나면 다음과 같은 커맨드 상태로 변경됩니다
+
+    root@f78ad95e8586:/workspace#
