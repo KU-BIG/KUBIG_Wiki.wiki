@@ -1,5 +1,10 @@
 # 1. pip3 설치
     sudo apt-get install python3-pip
+
+혹은
+
+    sudo apt install python3-pip
+
 - **pip란?** Python Package 설치, 버전 관리를 도와주는 툴
 - Ubuntu 18.04에 기본적으로 Python 3.6.8이 설치되어있는 것으로 보입니다
 
