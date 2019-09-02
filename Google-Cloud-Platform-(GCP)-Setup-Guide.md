@@ -1,21 +1,36 @@
 # 1. VM 인스턴스 만들기
 [[GCP] 구글 클라우드 플랫폼으로 분석 환경 무료로 만들기](https://right1203.github.io/tool/2018/09/30/gcp-datalab/)
 - Ubuntu 18.04 선택
+- 멀티프로세싱을 사용하지 않을거면 CPU 1개로 선택, 사용할거면 필요한 만큼
+- 처음 GPU 자원을 요청하고 난 뒤에 시간이 걸리기 때문에, 요청한 직후에는 GPU 서버가 만들어지지 않습니다. 
+- 처음 생성할때는 CPU 서버 세팅으로 해주세요
 - **[중요] 인스턴스를 켜두면 계속 요금이 과금되므로, 사용하지 않을때는 꼭 꺼주세요**
 
-## GPU를 사용하지 않는 경우
+## a) CPU 서버
 - VM 인스턴트를 만들때 GPU 부분을 건너뛰어도 됩니다
 - CUDA, CuDNN 관련된 부분을 건너뛰어도 됩니다
-- **'3. Compute Engine VM 생성'** 까지만 진행하고 아래 'SSH로 서버 접속'으로 넘어가시면 됩니다
+- **'3. Compute Engine VM 생성'** 을 완료한 뒤 아래 'SSH로 서버 접속'으로 넘어가시면 됩니다
+
+## b) GPU 서버
+- 내용 
 
 # 2. SSH로 서버 접속
 [생성된 GCP를 SSH로 접속하기](https://ruuci.tistory.com/6)
 - 윈도우는 테스트해보지 않았습니다. 누가 해보시고 코멘트 부탁드려요.  
 - window putty 없이 ssh 사용 : https://extrememanual.net/12589
 
-## 접속방법
+## 2-1. macOS, Ubuntu
+### 접속방법
     ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [id]@[외부ip]
 - ssh키를 생성할때 사용했던 비밀번호를 입력하면 서버에 연결할 수 있습니다
 
-## 예시
+### 예시
     ssh -L 9999:localhost:9999 -i ~/.ssh/rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
+
+## 2-2. Windows
+### 접속방법
+    ?
+- 내용
+### 예시
+    ?
+- 내용
