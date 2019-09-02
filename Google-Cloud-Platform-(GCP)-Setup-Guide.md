@@ -57,8 +57,8 @@
 - 위의 링크에서 'Generating SSH Keys' 섹션을 참고하시면 됩니다.
 - ssh키 위치는 아래 예시에서 Enter file in which to save the key에서 입력한 위치입니다.
 - 즉, 예시에서 6번째줄과 같이 하시면 됩니다.
-- 괄호를 제외한 채로 [id]에는 구글 이메일 앞의 아이디를 적어주시면 되고 외부ip는 google cloud platform왼쪽 목록의 VM인스턴스 
-  에서 확인하실 수 있습니다.
+- 괄호를 제외한 채로 [id]에는 google cloud platform 왼쪽 목록의 메타데이터에서 SSH키 항목 추가 후 확인되는 사용자 이름을 적어 
+  주시고 외부ip는 google cloud platform왼쪽 목록의 VM인스턴스에서 확인하실 수 있습니다.
 
 ### 예시
     cd.ssh
