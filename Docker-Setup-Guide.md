@@ -9,6 +9,7 @@
     curl -fsSL https://get.docker.com/ | sudo sh
 
 ## a-2) Docker 설치 (macOS)
+[Docker 설치 - mac편](https://kamang-it.tistory.com/entry/Docker-설치-Mac편)
     brew install docker
 
 ## b) Pytorch Container 설치/실행
