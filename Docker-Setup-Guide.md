@@ -5,7 +5,7 @@
 [초보를 위한 도커 안내서 - 설치하고 컨테이너 실행하기](https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html)  
 [Pytorch/Tensorflow를 위한 Docker 시작하기](https://www.quantumdl.com/entry/PyTorchTensorflow를-위한-Docker-시작하기)
 
-## a. Docker 설치
+## a) Docker 설치
 
 ### 1) Docker 설치 (Ubuntu 18.04)
     curl -fsSL https://get.docker.com/ | sudo sh
@@ -22,7 +22,7 @@
     인간적으로 여기에다가는 깔지 맙시다
 
 
-## b. Pytorch Container 설치/실행
+## b)Pytorch Container 설치/실행
     sudo docker run -it pytorch/pytorch
 
 - 시간이 좀 걸립니다. 정상입니다.
@@ -31,7 +31,7 @@
 
     root@f78ad95e8586:/workspace#
 
-## c. KUBIG CPU Container 설치/실행
+## c) KUBIG CPU Container 설치/실행
 
 - 저희가 주로 사용하는 패키지를 모두 셋업해둔 이미지입니다
 - 따로 환경설정을 할 필요없이, 도커를 실행하면 바로 데이터분석을 수행할수 있게 준비해두었습니다
