@@ -15,6 +15,7 @@
     sudo pip3 install xgboost
     sudo pip3 install catboost
     sudo pip3 install lightgbm
+    ...
     sudo pip3 install [패키지명]
 
 # 4 GPU Support
