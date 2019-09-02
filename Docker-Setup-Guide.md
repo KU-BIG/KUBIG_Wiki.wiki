@@ -10,7 +10,15 @@
 
 ## a-2) Docker 설치 (macOS)
 [Docker 설치 - mac편](https://kamang-it.tistory.com/entry/Docker-설치-Mac편)
+
     brew install docker
+
+[링크](https://docs.docker.com/docker-for-mac/install/)에서 로그인 후 서버 다운로드, 실행
+
+## a-3) Docker 설치 (Windows)
+
+    인간적으로 여기에다가는 깔지 맙시다
+
 
 ## b) Pytorch Container 설치/실행
     sudo docker run -it pytorch/pytorch
