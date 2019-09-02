@@ -49,7 +49,11 @@
 
 ## 2-2. Windows
 ### 접속방법
-    ?
+
+[Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
+
+    -f [저장할 위치]
+
 - 내용
 ### 예시
     ?
