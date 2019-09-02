@@ -81,11 +81,11 @@
 ## 계정 명이 한글일 경우:
 ### 예시 
 - .ssh 폴더를 C library 안에 생성
-- 관리자 권한으로 cmd 실행
-    ssh-keygen -f C:\.ssh\ssh  
-    Enter file in which to save the key (C:\~):rsa_key
-    Enter passpharase(empty for no passphrase):~
-    Enter same passphrase again:~
+- 관리자 권한으로 cmd 실행      
+    ssh-keygen -f C:\.ssh\ssh    
+    Enter file in which to save the key (C:\~):rsa_key    
+    Enter passpharase(empty for no passphrase):~     
+    Enter same passphrase again:~     
 - 그러면 C\.ssh에 ssh라는 pub 파일이 생성되어있을 것이다. 
 - 생성된 ssh 파일을 메모장으로 읽고 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 ssh 정보 등록. 
     ssh -i C:\.ssh\ssh [userid]@외부ip
