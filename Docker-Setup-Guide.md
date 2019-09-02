@@ -5,9 +5,11 @@
 [초보를 위한 도커 안내서 - 설치하고 컨테이너 실행하기](https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html)  
 [Pytorch/Tensorflow를 위한 Docker 시작하기](https://www.quantumdl.com/entry/PyTorchTensorflow를-위한-Docker-시작하기)
 
-## a) Docker 설치
+## a-1) Docker 설치 (Ubuntu 18.04)
     curl -fsSL https://get.docker.com/ | sudo sh
 
+## a-2) Docker 설치 (macOS)
+    brew install docker
 
 ## b) Pytorch Container 설치/실행
     sudo docker run -it pytorch/pytorch
