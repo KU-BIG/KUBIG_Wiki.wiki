@@ -57,5 +57,8 @@
     sudo pip3 install [패키지명] --force-reinstall
 
 
+여기서는 그렇지 않겠지만, 다른 환경에서 sudo권한이 없을 경우
+
+    pip3 install [패키지명] --user
 
 **컴퓨터에 문제가 생기면 컴퓨터를 때리거나, 지우고 다시 까는게 제일 현명한 방법입니다**
