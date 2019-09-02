@@ -23,3 +23,8 @@
 - 저희가 주로 사용하는 패키지를 모두 셋업해둔 이미지입니다
 - 따로 환경설정을 할 필요없이, 도커를 실행하면 바로 데이터분석을 수행할수 있게 준비해두었습니다
 
+# 3. 팀을 위한 Docker Image 생성/배포
+
+[이미지 만들고 배포하기](https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html)
+
+- 팀원을 위해 이미지를 만들어서 배포할수 있습니다
