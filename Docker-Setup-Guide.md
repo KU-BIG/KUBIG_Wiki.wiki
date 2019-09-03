@@ -45,6 +45,11 @@
     vim Dockerfile
 
 
+편집모드 진입
+
+    i
+
+
 스크립트 작성 (예시를 위해 주석을 포함하여 작성하였습니다)
 
     # 1. Install Ubuntu, 
@@ -75,6 +80,12 @@
 
     # 5. Install Packages (GPU Build)
 
+
+
+모두 작성한 후 esc 눌러 커맨드 모드로 변경한 뒤에, 저장 후 종료
+
+    !wq
+    
 
 
 
