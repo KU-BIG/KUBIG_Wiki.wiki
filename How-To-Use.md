@@ -1,4 +1,8 @@
-# 5. Jupyter Lab 실행
+# 1. SSH로 서버 접속
+
+
+
+# 2. Jupyter Lab 실행
     jupyter lab --ip=127.0.0.1 --port=9999 --NotebookApp.token=''
 
 위 명령어 실행 후, 인터넷 브라우저에서 localhost:9999 로 접속
