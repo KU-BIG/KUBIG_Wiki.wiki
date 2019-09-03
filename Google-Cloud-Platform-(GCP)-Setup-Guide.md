@@ -52,7 +52,7 @@
 
 [윈도우10 PUTTY 대신 CMD에서 ssh 접속, OpenSSH 클라이언트 활용하기](https://extrememanual.net/12589)
 
-    ssh -L 9999:localhost:9999 -i [ssh키 위치] [id]@[외부ip]
+    ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [id]@[외부ip]
 
 - [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)에서 'Generating SSH Keys' 섹션을 참고하시면 됩니다.
 - ssh키 위치는 아래 예시에서 Enter file in which to save the key에서 입력한 위치입니다.
