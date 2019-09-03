@@ -70,7 +70,7 @@
 
 ### 예시
 
-    ssh -L 9999:localhost:9999 -i C:\.ssh\rsa_key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
+    ssh -L 9999:localhost:9999 -i C:\.ssh\rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
 
 ----
 
