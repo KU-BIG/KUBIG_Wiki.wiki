@@ -65,7 +65,7 @@
     RUN         pip3 install jupyterlab --user
     RUN         pip3 install jupyter --user
 
-    # 3. Install Packages
+    # 3. Install Packages for Data Science
     RUN         pip3 install numpy
     RUN         pip3 install pandas
     RUN         pip3 install sklearn
@@ -78,3 +78,6 @@
     RUN         pip3 install catboost
     RUN         pip3 install lightgbm
     RUN         pip3 install 
+
+    # 5. Install Packages (GPU Build)
+
