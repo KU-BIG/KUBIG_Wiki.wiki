@@ -54,7 +54,7 @@
 
     ssh -L 9999:localhost:9999 -i [ssh키 위치] [id]@[외부ip]
 
-- 'Manually generating your SSH key in Windows'에서 'Generating SSH Keys' 섹션을 참고하시면 됩니다.
+- [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)에서 'Generating SSH Keys' 섹션을 참고하시면 됩니다.
 - ssh키 위치는 아래 예시에서 Enter file in which to save the key에서 입력한 위치입니다.
 - 즉, 예시에서 6번째줄과 같이 하시면 됩니다.
 - 괄호를 제외한 채로 [id]에는 google cloud platform 왼쪽 목록의 메타데이터에서 SSH키 항목 추가 후 확인되는 사용자 이름을 적어 
