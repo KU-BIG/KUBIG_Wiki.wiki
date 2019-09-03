@@ -76,6 +76,8 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
 ### SSH Key 생성
 [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 
+관리자 권한으로 cmd 실행
+
     cd C:\.ssh\
     ssh-keygen -f C:\.ssh\
 
