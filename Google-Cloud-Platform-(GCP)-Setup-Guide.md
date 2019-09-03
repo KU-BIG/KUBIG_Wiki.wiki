@@ -89,6 +89,8 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
 
     text rsa-gcp-key.pub
 
+Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당 내용 등록
+
 ### 접속방법
 
     ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [id]@[외부ip]
