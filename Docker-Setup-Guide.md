@@ -21,7 +21,8 @@
 
 ### 3) Windows
 
-    ?
+[링크](https://docs.docker.com/docker-for-windows/install/)에서 서버 다운로드 후 실행
+    
 
 
 ## b)Pytorch Container 설치/실행
@@ -80,4 +81,3 @@
     RUN         pip3 install 
 
     # 5. Install Packages (GPU Build)
-
