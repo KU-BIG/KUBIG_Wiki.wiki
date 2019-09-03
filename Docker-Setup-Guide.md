@@ -51,13 +51,15 @@
 
 스크립트 작성 (예시를 위해 주석을 포함하여 작성하였습니다)
 
-    # 1. Install Ubuntu, pip3
+    # 1. Install Ubuntu, 
     FROM        ubuntu:18.04
     MAINTAINER  hyeon95y@gmail.com
     RUN         apt-get -y update
-    RUN         apt-get -y install python3-pip
 
-    # 2. Install Jupyter
+    # 2. Install pip3, Jupyter, unzip, kaggle
+    RUN         apt-get -y install python3-pip
+    RUN         apt-get install unzip
+    RUN         pip3 install kaggle
     RUN         pip3 install jupyterlab --user
     RUN         pip3 install jupyter --user
 
@@ -74,5 +76,4 @@
     RUN         pip3 install catboost
     RUN         pip3 install lightgbm
     RUN         pip3 install 
-
 
