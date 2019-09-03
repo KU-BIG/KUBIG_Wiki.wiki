@@ -1,4 +1,3 @@
-[Google Cloud Platform에서 Tensorflow, Jupyter Notebook 설치 및 startup script 설정](https://zzsza.github.io/gcp/2018/06/14/install-tensorflow-jupyter-in-gcp/)
 
 # 1. pip3 설치
     sudo apt-get update
