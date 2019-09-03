@@ -21,7 +21,7 @@
 
 ### 3) Windows
 
-    인간적으로 여기에다가는 깔지 맙시다
+    ?
 
 
 ## b)Pytorch Container 설치/실행
@@ -34,6 +34,8 @@
     root@f78ad95e8586:/workspace#
 
 ## c) KUBIG CPU Container 설치/실행
+
+    sudo docker run -it -p 9999:9999 -v [local_folder]:[server_folder] hyeon95y/kubig
 
 - 저희가 주로 사용하는 패키지를 모두 셋업해둔 이미지입니다
 - 따로 환경설정을 할 필요없이, 도커를 실행하면 바로 데이터분석을 수행할수 있게 준비해두었습니다
@@ -76,4 +78,3 @@
     RUN         pip3 install catboost
     RUN         pip3 install lightgbm
     RUN         pip3 install 
-
