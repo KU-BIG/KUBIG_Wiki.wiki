@@ -25,6 +25,8 @@
    
 [Get Started with Docker for Windows](https://docs.docker.com/docker-for-windows/)
 
+    따로 커맨드라인으로 실행해야 할 건 없는듯
+
 
 ## b)Pytorch Container 설치/실행
     sudo docker run -it pytorch/pytorch
