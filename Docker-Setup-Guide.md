@@ -27,17 +27,7 @@
 
     따로 커맨드라인으로 실행해야 할 건 없는듯
 
-
-## b)Pytorch Container 설치/실행
-    sudo docker run -it pytorch/pytorch
-
-- 시간이 좀 걸립니다. 정상입니다.
-
-실행되고 나면 다음과 같은 커맨드 상태로 변경됩니다
-
-    root@f78ad95e8586:/workspace#
-
-## c) KUBIG CPU Container 설치/실행
+## b) KUBIG CPU Container 설치/실행
 
     sudo docker run -it -p 9999:9999 -v [local_folder]:[server_folder] hyeon95y/kubig
 
@@ -84,3 +74,22 @@
     RUN         pip3 install 
 
     # 5. Install Packages (GPU Build)
+
+
+
+
+
+
+
+
+---- 
+Draft
+
+## b)Pytorch Container 설치/실행
+    sudo docker run -it pytorch/pytorch
+
+- 시간이 좀 걸립니다. 정상입니다.
+
+실행되고 나면 다음과 같은 커맨드 상태로 변경됩니다
+
+    root@f78ad95e8586:/workspace#
