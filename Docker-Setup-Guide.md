@@ -22,7 +22,8 @@
 ### 3) Windows
 
 [링크](https://docs.docker.com/docker-for-windows/install/)에서 서버 다운로드 후 실행
-    
+   
+[Get Started with Docker for Windows](https://docs.docker.com/docker-for-windows/)
 
 
 ## b)Pytorch Container 설치/실행
