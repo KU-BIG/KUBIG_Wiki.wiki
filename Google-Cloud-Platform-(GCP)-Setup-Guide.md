@@ -50,8 +50,13 @@
 ### OpenSSH 설정
 [윈도우10 PUTTY 대신 CMD에서 ssh 접속, OpenSSH 클라이언트 활용하기](https://extrememanual.net/12589)
 
-### SSH Key 생성, GCP에 등록
+### SSH Key 생성
 [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
+
+    cd C:\.ssh\
+    text rsa-gcp-key
+
+### GCP에 SSH Key 등록
 
 ### 접속방법
 
