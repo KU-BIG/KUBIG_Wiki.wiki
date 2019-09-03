@@ -77,7 +77,7 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
 [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 
     cd C:\.ssh\
-
+    ssh-keygen -f C:\.ssh\
 
 ### GCP에 SSH Key 등록
 
