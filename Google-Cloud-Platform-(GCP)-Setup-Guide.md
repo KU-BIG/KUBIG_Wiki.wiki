@@ -1,5 +1,8 @@
 # 1. VM 인스턴스 만들기
+[Google Cloud Platform 가입 및 소개](https://zzsza.github.io/gcp/2018/01/01/gcp-intro/)
 [[GCP] 구글 클라우드 플랫폼으로 분석 환경 무료로 만들기](https://right1203.github.io/tool/2018/09/30/gcp-datalab/)
+
+
 - **[중요] 인스턴스를 켜두면 계속 요금이 과금되므로, 사용하지 않을때는 꼭 꺼주세요**
 - 처음 GPU 자원을 요청하고 난 뒤에 시간이 걸리기 때문에, 요청한 직후에는 GPU 서버가 만들어지지 않습니다. 
 - 처음 생성할때는 CPU 서버 세팅으로 해주세요
