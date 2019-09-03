@@ -1,5 +1,6 @@
 # 1. VM 인스턴스 만들기
 [Google Cloud Platform 가입 및 소개](https://zzsza.github.io/gcp/2018/01/01/gcp-intro/)
+
 [[GCP] 구글 클라우드 플랫폼으로 분석 환경 무료로 만들기](https://right1203.github.io/tool/2018/09/30/gcp-datalab/)
 
 
@@ -40,9 +41,20 @@
 
 ## 2-1. macOS, Ubuntu
 
-### SSH Key 생성, GCP 등록
+### SSH Key 생성
+
+    ssh-keygen -t rsa -f ~/.ssh/[파일이름] -C "[id]"
+
+예시
 
     ssh-keygen -t rsa -f ~/.ssh/rsa-gcp-key -C "hyeon95y@gmail.com"
+
+### GCP에 SSH Key 등록
+
+    cat ~/.ssh/[파일이름].pub
+
+예시
+
     cat ~/.ssh/rsa-gcp-key.pub
 
 ### 접속방법
@@ -63,9 +75,15 @@
 [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 
     cd C:\.ssh\
-    text rsa-gcp-key.pub
+
 
 ### GCP에 SSH Key 등록
+
+    text [파일이름].pub
+
+예시
+
+    text rsa-gcp-key.pub
 
 ### 접속방법
 
