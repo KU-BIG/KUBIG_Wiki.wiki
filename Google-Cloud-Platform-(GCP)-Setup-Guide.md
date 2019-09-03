@@ -36,6 +36,12 @@
 [생성된 GCP를 SSH로 접속하기](https://ruuci.tistory.com/6)
 
 ## 2-1. macOS, Ubuntu
+
+### SSH Key 생성, GCP 등록
+
+    ssh-keygen -t rsa -f ~/.ssh/rsa-gcp-key -C "hyeon95y@gmail.com"
+    cat ~/.ssh/rsa-gcp-key.pub
+
 ### 접속방법
     ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [id]@[외부ip]
 - ssh키를 생성할때 사용했던 비밀번호를 입력하면 서버에 연결할 수 있습니다
@@ -53,7 +59,7 @@
 ### SSH Key 생성
 [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 
-    cd C:\.ssh\
+    cd C:\.ssh\rsa-gcp-key.pub
     text rsa-gcp-key
 
 ### GCP에 SSH Key 등록
