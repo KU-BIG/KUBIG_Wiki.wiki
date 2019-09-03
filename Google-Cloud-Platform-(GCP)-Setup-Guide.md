@@ -34,8 +34,6 @@
 
 # 2. SSH로 서버 접속
 [생성된 GCP를 SSH로 접속하기](https://ruuci.tistory.com/6)
-- 윈도우는 테스트해보지 않았습니다. 누가 해보시고 코멘트 부탁드려요.  
-- window putty 없이 ssh 사용 : https://extrememanual.net/12589
 
 ## 2-1. macOS, Ubuntu
 ### 접속방법
@@ -52,9 +50,11 @@
 
 [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 
+[윈도우10 PUTTY 대신 CMD에서 ssh 접속, OpenSSH 클라이언트 활용하기](https://extrememanual.net/12589)
+
     ssh -L 9999:localhost:9999 -i [ssh키 위치] [id]@[외부ip]
 
-- 위의 링크에서 'Generating SSH Keys' 섹션을 참고하시면 됩니다.
+- 'Manually generating your SSH key in Windows'에서 'Generating SSH Keys' 섹션을 참고하시면 됩니다.
 - ssh키 위치는 아래 예시에서 Enter file in which to save the key에서 입력한 위치입니다.
 - 즉, 예시에서 6번째줄과 같이 하시면 됩니다.
 - 괄호를 제외한 채로 [id]에는 google cloud platform 왼쪽 목록의 메타데이터에서 SSH키 항목 추가 후 확인되는 사용자 이름을 적어 
@@ -90,4 +90,3 @@
 - 생성된 ssh 파일을 메모장으로 읽고 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 ssh 정보 등록.     
     ssh -i C:\.ssh\ssh [userid]@외부ip     
 로 접속하면 성공적으로 접속할 수 있다. 이후 과정은 위와 동일하게 진행하면 된다. 
-
