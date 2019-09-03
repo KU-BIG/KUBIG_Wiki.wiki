@@ -59,8 +59,8 @@
 ### SSH Key 생성
 [Manually generating your SSH key in Windows](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-windows)
 
-    cd C:\.ssh\rsa-gcp-key.pub
-    text rsa-gcp-key
+    cd C:\.ssh\
+    text rsa-gcp-key.pub
 
 ### GCP에 SSH Key 등록
 
