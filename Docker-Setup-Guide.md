@@ -80,6 +80,8 @@
 
     # 5. Install Packages (GPU Build)
 
+    # 6. Copy Source
+    COPY . /usr/src/kubig
 
 
 모두 작성한 후 esc 눌러 커맨드 모드로 변경한 뒤에, 저장 후 종료
