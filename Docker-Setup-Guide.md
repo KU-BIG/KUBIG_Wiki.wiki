@@ -62,7 +62,7 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 ### 스크립트 작성 (예시를 위해 주석을 포함하여 작성하였습니다)
 
-    # 1. Install Ubuntu, 
+    # 1. Install Ubuntu
     FROM        ubuntu:18.04
     MAINTAINER  hyeon95y@gmail.com
     RUN         apt-get -y update
@@ -121,6 +121,10 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
     docker tag kubig hyeon95y/kubig:3
 
 ### 업로드
+
+    docker push TARGET_IMAGE[:TAG]
+    
+### 예시
 
     docker push hyeon95y/kubig:3
     
