@@ -61,8 +61,8 @@
     RUN         apt-get -y install python3-pip
     RUN         apt-get install unzip
     RUN         pip3 install kaggle
-    RUN         pip3 install jupyterlab --user
-    RUN         pip3 install jupyter --user
+    RUN         pip3 install jupyterlab
+    RUN         pip3 install jupyter
 
     # 3. Install Packages for Data Science
     RUN         pip3 install numpy
