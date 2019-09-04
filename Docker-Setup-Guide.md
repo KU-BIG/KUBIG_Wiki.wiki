@@ -87,6 +87,12 @@
 모두 작성한 후 esc 눌러 커맨드 모드로 변경한 뒤에, 저장 후 종료
 
     !wq
+
+
+
+이미지 빌드
+
+    sudo docker build -t kubig .
     
 
 
