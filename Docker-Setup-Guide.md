@@ -76,7 +76,7 @@
     RUN         pip3 install xgboost
     RUN         pip3 install catboost
     RUN         pip3 install lightgbm
-    RUN         pip3 install 
+    RUN         pip3 install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html
 
     # 5. Install Packages (GPU Build)
 
