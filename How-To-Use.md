@@ -1,5 +1,7 @@
 # 1. Google Cloud Platform에서 인스턴스 시작
 
+Compute Engine -> VM 인스턴스 -> 인스턴스 체크 -> 시작
+
 # 2. SSH로 서버 접속
 
 ## a) macOS, Ubuntu
