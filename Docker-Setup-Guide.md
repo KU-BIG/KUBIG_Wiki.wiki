@@ -44,6 +44,8 @@
 
 - 팀원을 위해 이미지를 만들어서 배포할수 있습니다
 
+## a) 이미지 만들기
+
 스크립트 생성
 
     vim Dockerfile
@@ -100,6 +102,7 @@
 
     sudo docker build -t kubig .
 
+## b) 이미지 배포
 
 배포하기
 
@@ -117,21 +120,3 @@
 
     docker push hyeon95y/kubig:3
     
-
-
-
-
-
-
-
----- 
-Draft
-
-## b)Pytorch Container 설치/실행
-    sudo docker run -it pytorch/pytorch
-
-- 시간이 좀 걸립니다. 정상입니다.
-
-실행되고 나면 다음과 같은 커맨드 상태로 변경됩니다
-
-    root@f78ad95e8586:/workspace#
