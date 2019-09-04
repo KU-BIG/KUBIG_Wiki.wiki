@@ -29,10 +29,14 @@
 
 ## b) KUBIG CPU Container 설치/실행
 
-    sudo docker run -it -p 9999:9999 -v [local_folder]:[server_folder] hyeon95y/kubig
+    sudo docker run -it -p 9999:9999 -v [local_folder]:[server_folder] hyeon95y/kubig:5
 
 - 저희가 주로 사용하는 패키지를 모두 셋업해둔 이미지입니다
 - 따로 환경설정을 할 필요없이, 도커를 실행하면 바로 데이터분석을 할 수 있게 준비해두었습니다
+
+예시
+
+    mount하는거 테스트해보고 작성
 
 # 3. 팀을 위한 Docker Image 생성/배포
 
