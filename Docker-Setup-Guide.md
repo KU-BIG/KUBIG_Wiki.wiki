@@ -63,6 +63,9 @@
     RUN         pip3 install kaggle
     RUN         pip3 install jupyterlab
     RUN         pip3 install jupyter
+    
+    # 3. Install Github
+    RUN         apt-get install git-core
 
     # 3. Install Packages for Data Science
     RUN         pip3 install numpy
