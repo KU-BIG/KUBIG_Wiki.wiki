@@ -1,6 +1,6 @@
 앞의 가이드를 순서대로 따라오셨다면, 아래 내용은 GCP Server에 접속한 뒤에 이루어지는 내용입니다.
 
-GCP Server는 Ubuntu 18.04이므로, 1) Ubuntu 18.04 의 내용을 따라가시면 됩니다 :)
+GCP Server는 Ubuntu 18.04이므로, 'a) Docker 설치 - 1) Ubuntu 18.04' 의 내용을 따라가시면 됩니다 :)
 
 # 1. Docker 설명
 [초보를 위한 도커 안내서 - 도커란 무엇인가?](https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html)  
