@@ -37,7 +37,7 @@ GCP Server는 Ubuntu 18.04이므로, 1) Ubuntu 18.04 의 내용을 따라가시�
 - 저희가 주로 사용하는 패키지를 모두 셋업해둔 이미지입니다
 - 따로 환경설정을 할 필요없이, 도커를 실행하면 바로 데이터분석을 할 수 있게 준비해두었습니다
 
-예시
+### 예시
 
     mount하는거 테스트해보고 작성
 
@@ -49,17 +49,17 @@ GCP Server는 Ubuntu 18.04이므로, 1) Ubuntu 18.04 의 내용을 따라가시�
 
 ## a) 이미지 만들기
 
-스크립트 생성
+### 스크립트 생성
 
     vim Dockerfile
 
 
-편집모드 진입
+### 편집모드 진입
 
     i
 
 
-스크립트 작성 (예시를 위해 주석을 포함하여 작성하였습니다)
+### 스크립트 작성 (예시를 위해 주석을 포함하여 작성하였습니다)
 
     # 1. Install Ubuntu, 
     FROM        ubuntu:18.04
@@ -101,25 +101,25 @@ GCP Server는 Ubuntu 18.04이므로, 1) Ubuntu 18.04 의 내용을 따라가시�
 
 
 
-이미지 빌드
+### 이미지 빌드
 
     sudo docker build -t kubig .
 
 ## b) 이미지 배포
 
-배포하기
+### 로그인
 
     docker login
 
-이미지 태그
+### 이미지 태그
 
     docker tag SOURCE_IMAGE[:TAG] TARGET_IMAGE[:TAG]
 
-예시
+### 예시
 
     docker tag kubig hyeon95y/kubig:3
 
-업로드
+### 업로드
 
     docker push hyeon95y/kubig:3
     
