@@ -1,4 +1,6 @@
-# 1. SSH로 서버 접속
+# 1. Google Cloud Platform에서 인스턴스 시작
+
+# 2. SSH로 서버 접속
 
 ## a) macOS, Ubuntu
 
@@ -20,11 +22,11 @@
 
     ssh -L 9999:localhost:9999 -i C:\.ssh\rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
 
-# 2. Docker 실행
+# 3. Docker 실행
 
     sudo docker run -it -p 9999:9999 hyeon95y/kubig:4
 
-# 3. Jupyter Lab 실행
+# 4. Jupyter Lab 실행
 
     sudo jupyter lab --ip=0.0.0.0 --port=9999 --NotebookApp.token='' --allow-root
 
