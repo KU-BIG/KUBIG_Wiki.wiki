@@ -4,26 +4,28 @@
 
 ### 접속방법
 
-ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [메타데이터-SSH키의 '사용자 이름']@[외부ip]
+    ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [메타데이터-SSH키의 '사용자 이름']@[외부ip]
 
 ### 예시
 
-ssh -L 9999:localhost:9999 -i ~/.ssh/rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
+    ssh -L 9999:localhost:9999 -i ~/.ssh/rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
 
 ## b) Windows
 
 ### 접속방법
 
-ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [메타데이터-SSH키의 '사용자 이름']@[외부ip]
+    ssh -L 9999:localhost:9999 -i [ssh키 위치] -o ServerAliveInterval=15 -o ServerAliveCountMax=3 [메타데이터-SSH키의 '사용자 이름']@[외부ip]
 
 ### 예시
 
-ssh -L 9999:localhost:9999 -i C:\.ssh\rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
+    ssh -L 9999:localhost:9999 -i C:\.ssh\rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
 
 # 2. Docker 실행
 
+    sudo docker run -it -p 9999:9999 hyeon95y/kubig:4
 
 # 3. Jupyter Lab 실행
+
     sudo jupyter lab --ip=0.0.0.0 --port=9999 --NotebookApp.token='' --allow-root
 
 위 명령어 실행 후, 인터넷 브라우저에서 localhost:9999 로 접속
