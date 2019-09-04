@@ -43,11 +43,11 @@
 
 ### SSH Key 생성
 
-    ssh-keygen -t rsa -f ~/.ssh/[파일이름] -C "[id]"
+    ssh-keygen -f ~/.ssh/[파일이름] -C "[id]"
 
 예시
 
-    ssh-keygen -t rsa -f ~/.ssh/rsa-gcp-key -C "hyeon95y@gmail.com"
+    ssh-keygen -f ~/.ssh/rsa-gcp-key -C "hyeon95y@gmail.com"
 
 ### GCP에 SSH Key 등록
 
