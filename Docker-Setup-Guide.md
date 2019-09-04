@@ -60,12 +60,11 @@
     # 2. Install pip3, Jupyter, unzip, kaggle
     RUN         apt-get -y install python3-pip
     RUN         apt-get install unzip
+    RUN         apt-get install git
+    RUN         apt-get install screen
     RUN         pip3 install kaggle
     RUN         pip3 install jupyterlab
     RUN         pip3 install jupyter
-    
-    # 3. Install Github
-    RUN         apt-get install git-core
 
     # 3. Install Packages for Data Science
     RUN         pip3 install numpy
