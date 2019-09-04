@@ -114,7 +114,7 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 ### 이미지 태그
 
-    docker tag SOURCE_IMAGE[:TAG] TARGET_IMAGE[:TAG]
+    docker tag [SOURCE_IMAGE:TAG] [TARGET_IMAGE:TAG]
 
 ### 예시
 
@@ -122,7 +122,7 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 ### 업로드
 
-    docker push TARGET_IMAGE[:TAG]
+    docker push [TARGET_IMAGE:TAG]
     
 ### 예시
 
