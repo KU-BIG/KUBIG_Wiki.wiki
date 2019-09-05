@@ -13,7 +13,7 @@
 
 #### Windows
 
-    scp -r -i C:\.ssh\rsa-gcp-key C:\Dir_To_Send hyeon95y@12.34.56.789
+    scp -r -i C:\.ssh\rsa-gcp-key C:\Dir_To_Send hyeon95y@12.34.56.789:~
 
 로컬에서 실행
 
