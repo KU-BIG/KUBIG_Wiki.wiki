@@ -28,6 +28,8 @@ Compute Engine -> VM 인스턴스 -> 인스턴스 체크 -> 시작
 
     sudo docker run -it -p 9999:9999 hyeon95y/kubig:4
 
+**서버를 사용하지 않고 macOS/Windows에서 도커를 사용하고자 할 경우에는 Docker 서버를 직접 켜야합니다**
+
 # 4. Jupyter Lab 실행
 
     sudo jupyter lab --ip=0.0.0.0 --port=9999 --NotebookApp.token='' --allow-root
