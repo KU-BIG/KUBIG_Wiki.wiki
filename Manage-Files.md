@@ -16,7 +16,7 @@
 
 예시
 
-    scp -r -i /.ssh/rsa-gcp-key hyeon95y@12.34.56.789:~ /Users/File_To_Send
+    scp -r -i /.ssh/rsa-gcp-key hyeon95y@12.34.56.789:~/Dir_To_Send /Users/Dir_To_Receive
 
 로컬에서 실행
 
