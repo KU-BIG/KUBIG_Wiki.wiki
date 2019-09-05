@@ -86,6 +86,10 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
     mkdir C:\.ssh
     ssh-keygen -f C:\.ssh\rsa-gcp-key -C "hyeon95y@gmail.com"
 
+    Enter passphrase (empty for no passphrase):
+
+비밀번호로 사용할 키워드 입력
+
 ### GCP에 SSH Key 등록
 
     type C:\.ssh\[파일이름].pub
