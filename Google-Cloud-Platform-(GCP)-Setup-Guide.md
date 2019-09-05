@@ -88,11 +88,11 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
 
 ### GCP에 SSH Key 등록
 
-    type [파일이름].pub
+    type C:\.ssh\[파일이름].pub
 
 예시
 
-    type rsa-gcp-key.pub
+    type C:\.ssh\rsa-gcp-key.pub
 
 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당 내용 등록
 
