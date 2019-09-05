@@ -67,21 +67,21 @@
 
 ### 로그인
 
-    docker login
+    sudo docker login
 
 ### 이미지 태그
 
-    docker tag [SOURCE_IMAGE:TAG] [TARGET_IMAGE:TAG]
+    sudo docker tag [SOURCE_IMAGE:TAG] [TARGET_IMAGE:TAG]
 
 ### 예시
 
-    docker tag kubig hyeon95y/kubig:3
+    sudo docker tag kubig hyeon95y/kubig:3
 
 ### 업로드
 
-    docker push [TARGET_IMAGE:TAG]
+    sudo docker push [TARGET_IMAGE:TAG]
     
 ### 예시
 
-    docker push hyeon95y/kubig:3
+    sudo docker push hyeon95y/kubig:3
     
