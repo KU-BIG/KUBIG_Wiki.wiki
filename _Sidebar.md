@@ -14,6 +14,10 @@
 ### Windows Setup Guide
 * [Windows에서 Docker 사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-in-Windows)
 
+----
+### Mac Setup Guide
+* [Mac에서 Docker 사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-in-macOS)
+
 ### More
 * [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
 * [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
