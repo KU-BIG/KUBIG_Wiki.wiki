@@ -49,7 +49,11 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 서버에서 실행할 때
 
+    sudo docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:4
+    cd home
+
 로컬에서 실행할 때 
+
     sudo docker run -it -p 9999:9999 -v /Users/hyeonwooyoo/Library/Mobile\ Documents/com~apple~CloudDocs/2.\ KU/2019-2/IEEE\ Fraud\ Detection:/home hyeon95y/kubig:4
 
 # 3. 팀을 위한 Docker Image 생성/배포
