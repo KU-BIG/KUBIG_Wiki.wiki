@@ -16,22 +16,6 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 ### 1) Ubuntu 18.04
     curl -fsSL https://get.docker.com/ | sudo sh
 
-### 2) macOS
-[Docker 설치 - mac편](https://kamang-it.tistory.com/entry/Docker-설치-Mac편)
-
-    brew install docker
-
-[링크](https://docs.docker.com/docker-for-mac/install/)에서 로그인 후 서버 다운로드, 실행
-
-### 3) Windows
-
-[링크](https://docs.docker.com/docker-for-windows/install/)에서 서버 다운로드 후 실행
-   
-[Install Docker Desktop on Windows (Windows 10 Pro)](https://docs.docker.com/docker-for-windows/install/)
-
-[Install Docker Toolbox on Windows (Windows 10 Home을 사용하는 경우)](https://github.com/docker/toolbox/releases)
-
-    따로 커맨드라인으로 실행해야 할 건 없는듯
 
 ## b) KUBIG CPU Container 설치/실행
 
@@ -47,14 +31,4 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 #### 서버(Ubuntu)에서 실행할 때
 
     sudo docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:cpu
-    cd home
-
-#### macOS
-
-    sudo docker run -it -p 9999:9999 -v /Users/hyeonwooyoo/Library/Mobile\ Documents/com~apple~CloudDocs/2.\ KU/2019-2/IEEE\ Fraud\ Detection:/home hyeon95y/kubig:cpu
-    cd home
-
-#### Windows
-
-    sudo docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
     cd home
