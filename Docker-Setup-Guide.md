@@ -32,3 +32,5 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
     sudo docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:cpu
     cd home
+
+**hyeon95y/kubig:cpu는 이미지 이름이므로, 본인이 사용중인 아이디와 관계없이 hyeon95y/kubig:cpu로 넣어주셔야 합니다.'
