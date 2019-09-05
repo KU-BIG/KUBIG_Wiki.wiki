@@ -78,16 +78,21 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
 
 관리자 권한으로 cmd 실행
 
-    cd C:\.ssh\
-    ssh-keygen -f C:\.ssh\
-
-### GCP에 SSH Key 등록
-
-    text [파일이름].pub
+    mkdir C:\.ssh
+    ssh-keygen -f C:\.ssh\[파일이름] -C "[id]"
 
 예시
 
-    text rsa-gcp-key.pub
+    mkdir C:\.ssh
+    ssh-keygen -f C:\.ssh\rsa-gcp-key -C "hyeon95y@gmail.com"
+
+### GCP에 SSH Key 등록
+
+    type [파일이름].pub
+
+예시
+
+    type rsa-gcp-key.pub
 
 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당 내용 등록
 
