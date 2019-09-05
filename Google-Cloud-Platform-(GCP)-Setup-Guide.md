@@ -104,7 +104,7 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
     .......  
     ...../CLT hyeon95y@gmail.com
 
-Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당 내용 등록
+전체 복사해서 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당 내용 등록
 
 ### 접속방법
 
