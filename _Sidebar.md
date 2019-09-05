@@ -10,6 +10,9 @@
 4. [파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
 
 
+----
+### Windows Setup Guide
+* Windows에서 Docker 사용하기(https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-in-Windows)
 
 ### More
 * [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
