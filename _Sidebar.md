@@ -16,7 +16,8 @@
 
 ----
 ### Local Setup Guide
-* [Local에서 Docker 사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
+* [Local에서 Docker 설치하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
+* [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Use-Local)
 
 ----
 ### Personal
