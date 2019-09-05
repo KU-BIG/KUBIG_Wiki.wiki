@@ -35,7 +35,7 @@ Compute Engine -> VM 인스턴스 -> 인스턴스 체크 -> 시작
 
 # 4. Jupyter Lab 실행
 
-    sudo jupyter lab --ip=0.0.0.0 --port=9999 --NotebookApp.token='' --allow-root
+    jupyter lab --ip=0.0.0.0 --port=9999 --NotebookApp.token='' --allow-root
 
 위 명령어 실행 후, 인터넷 브라우저에서 localhost:9999 로 접속
 
