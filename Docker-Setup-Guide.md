@@ -81,6 +81,7 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
     RUN         apt-get install unzip
     RUN         apt-get install git
     RUN         apt-get install screen
+    RUN         apt-get install htop
     RUN         pip3 install kaggle
     RUN         pip3 install jupyterlab
     RUN         pip3 install jupyter
