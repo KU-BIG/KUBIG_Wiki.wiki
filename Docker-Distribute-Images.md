@@ -25,10 +25,10 @@
 
     # 2. Install pip3, Jupyter, unzip, kaggle
     RUN         apt-get -y install python3-pip
-    RUN         apt-get install unzip
+    RUN         apt-get -y install unzip
     RUN         apt-get -y install git
-    RUN         apt-get install screen
-    RUN         apt-get install htop
+    RUN         apt-get -y install screen
+    RUN         apt-get -y install htop
     RUN         pip3 install kaggle
     RUN         pip3 install jupyterlab
     RUN         pip3 install jupyter
