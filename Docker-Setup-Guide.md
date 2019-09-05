@@ -27,7 +27,9 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 [링크](https://docs.docker.com/docker-for-windows/install/)에서 서버 다운로드 후 실행
    
-[Install Docker Desktop on Windows](https://docs.docker.com/docker-for-windows/install/)
+[Install Docker Desktop on Windows (Windows 10 Pro)](https://docs.docker.com/docker-for-windows/install/)
+
+[Install Docker Toolbox on Windows (Windows 10 Home을 사용하는 경우)](https://docs.docker.com/toolbox/toolbox_install_windows/)
 
     따로 커맨드라인으로 실행해야 할 건 없는듯
 
