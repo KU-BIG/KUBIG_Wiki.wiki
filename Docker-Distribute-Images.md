@@ -1,4 +1,4 @@
-# 3. 팀을 위한 Docker Image 생성/배포
+# 1. 팀을 위한 Docker Image 생성/배포
 
 [이미지 만들고 배포하기](https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html)
 
