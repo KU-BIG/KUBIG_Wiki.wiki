@@ -100,9 +100,9 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
 
 실행결과
 
-    ssh-rsa AAA 
+    ssh-rsa AAA.....
     .......  
-    /CLT hyeon95y@gmail.com
+    ...../CLT hyeon95y@gmail.com
 
 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당 내용 등록
 
