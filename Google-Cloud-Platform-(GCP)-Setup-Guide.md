@@ -98,6 +98,12 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당
 
     type C:\.ssh\rsa-gcp-key.pub
 
+실행결과
+
+    ssh-rsa AAA 
+    .......  
+    /CLT hyeon95y@gmail.com
+
 Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 해당 내용 등록
 
 ### 접속방법
