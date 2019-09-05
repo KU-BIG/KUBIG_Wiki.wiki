@@ -9,15 +9,14 @@
 3. [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/How-To-Use)
 4. [파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
 
-
-----
-### Local Setup Guide
-* [Local에서 Docker 사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
-
 ### More
 * [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
 * [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
 * [GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
+
+----
+### Local Setup Guide
+* [Local에서 Docker 사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
 
 ----
 ### Personal
