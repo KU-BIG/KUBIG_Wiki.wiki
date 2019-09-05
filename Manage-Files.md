@@ -3,11 +3,11 @@
 [SCP 파일 전송, 수신 사용법](https://jink1982.tistory.com/58)
 
 ## a) 로컬에서 서버로 전송
-    scp -r [보낼 폴더] [id]@[ip]:[받을 폴더]
+    scp -r -i [ssh키 위치] [보낼 폴더] [id]@[ip]:[받을 폴더]
 
 예시
 
-    scp -r /local/dir_to_send hyeon95y@12.34.56.789:/server/dir_to_receive
+    scp -r -i /.ssh/rsa-gcp-key /Users/File_To_Send hyeon95y@12.34.56.789:~
 
 로컬에서 실행
 
