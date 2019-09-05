@@ -42,17 +42,15 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 ### 예시
 
-서버에서 실행할 때
+#### 서버(Ubuntu)에서 실행할 때
 
     sudo docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:cpu
     cd home
 
-로컬에서 실행할 때 
-
-macOS
+#### macOS
 
     sudo docker run -it -p 9999:9999 -v /Users/hyeonwooyoo/Library/Mobile\ Documents/com~apple~CloudDocs/2.\ KU/2019-2/IEEE\ Fraud\ Detection:/home hyeon95y/kubig:cpu
 
-Windows
+#### Windows
 
     sudo docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
