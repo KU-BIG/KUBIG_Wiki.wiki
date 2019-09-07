@@ -6,20 +6,20 @@
 * [KUBIG Templates](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Templates)
 
 ----
-### Local Setup Guide
+## Local Setup Guide
 * [Local에서 Docker 설치하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
 * [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Use-Local)
 
 ----
 
-### More
+## More
 
 * [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Install-Packages)
 * [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
 * [GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
 
 ----
-### GCP Setup Guide
+## Google Cloud Platform Setup Guide
 1. [VM 인스턴트 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
 2. [Docker 설치, 이미지 내려받기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Setup-Guide)
 3. [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/How-To-Use)
@@ -29,16 +29,16 @@
 
 
 ----
-### Personal
+## Personal
 * [Hyeonwoo Yoo](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Hyeonwoo-Yoo)
 * ...
 
 ----
-### KUBIG_Staff
+## KUBIG_Staff
 * [For staff only](https://github.com/hyeon95y/KUBIG_Staff)
 
 ----
-### Draft
+## Draft
 
 * [Kaggle API](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Kaggle_API)
 * [Windows SSH Key 생성](https://github.com/KU-BIG/KUBIG_Wiki/wiki/SSH_Key_for_Windows)
