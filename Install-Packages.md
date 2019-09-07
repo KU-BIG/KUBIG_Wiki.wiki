@@ -7,13 +7,17 @@
 
     y
 
-# 3. 그 외 많이 쓰는 패키지들
+# 2. 패키지 설치
 
     pip3 install [패키지명]
 
 예시
 
     pip3 install numpy
+
+# 3. Jupyter Lab 실행
+
+- 앞선 가이드와 같이 다시 실행하여 사용하시면 됩니다
 
 
 # Issues
