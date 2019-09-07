@@ -4,6 +4,7 @@
 - [Screen Command 사용법(Linux, Max)](https://medium.com/@erwinousy/screen-command-사용법-linux-mac-62bf5dd23110)
 - [본격 macOS에 개발 환경 구축하기](https://subicura.com/2017/11/22/mac-os-development-environment-setup.html)
 - [Jupyter Lab : Evolution of the Jupyter Notebook](https://towardsdatascience.com/jupyter-lab-evolution-of-the-jupyter-notebook-5297cacde6b)
+- [vim에 매료되다](http://blog.weirdx.io/post/55992?fbclid=IwAR1eXk1NhfP7tfvu7lm02jBhDimTwLQ_BgO5_pp_nSgKDk0FK87UKvJ0o-k)
 
 # Statistics
 - [Mathematics for Machine Learning](https://mml-book.github.io/?fbclid=IwAR05ao3e5NZLi4lDlrO-EobbnxhD20KL5tzgtJ0y0BR_uQmfjbwubgStOpw)
@@ -73,6 +74,8 @@
 - [Convolutional Neural Networks for Visual Recognition](https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
 
 - [Dive into Deep Learning (한글 번역)](http://ko.d2l.ai/?fbclid=IwAR1YnBHSKRaTM10ICrIbmAaMY96_jImnBziBMYSbsDA-O3ClIlQiafE26AU)
+
+- [Deep Learning Drizzle](https://github.com/kmario23/deep-learning-drizzle?fbclid=IwAR2l9_Ub-OPqFt7ia08gtRuRVK8NbkD3lRVbFKQ-ZgatBbrGkFhJ77L45O0)
 
 # Introduction to Reinforcement Learning
 
