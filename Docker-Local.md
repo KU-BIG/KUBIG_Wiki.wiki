@@ -62,3 +62,6 @@
 
     docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
     cd home
+
+
+** 명령 프롬프트를 끄면 안돼요 **
