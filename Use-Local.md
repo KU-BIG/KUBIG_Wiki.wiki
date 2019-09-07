@@ -2,11 +2,22 @@
     
 **서버를 사용하지 않고 macOS/Windows에서 도커를 사용하고자 할 경우에는 Docker 서버를 직접 켜야합니다**
 - macOS : Docker 클릭하여 실행
-- Windows : Docker Toolbox 클릭하여 실행
+- Windows 10 Pro : Doc
+- Windows 10 Home : Docker Toolbox 관리자 권한으로 실행
 
 
+접속방법
 
-    docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:cpu
+
+    docker run -it -p 9999:9999 -v [접속하려는 폴더]:/home hyeon95y/kubig:cpu
+
+예시 (Windows)
+
+    docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
+
+예시 (macOS)
+
+    sudo docker run -it -p 9999:9999
 
 
 # 2. Jupyter Lab 실행
