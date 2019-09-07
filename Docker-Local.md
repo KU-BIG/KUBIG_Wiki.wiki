@@ -27,6 +27,12 @@
 
 # 2. Docker 실행
 
+- macOS : Docker 클릭하여 실행
+
+- Windows 10 Pro : Docker Desktop 클릭하여 실행
+
+- Windows 10 Home : Docker Toolbox 클릭하여 실행
+
 # 3. kubig:cpu container 다운받아 실행
 
 #### macOS
