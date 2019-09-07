@@ -15,9 +15,11 @@
 
 [Install Docker Toolbox on Windows (Windows 10 Home을 사용하는 경우)](https://github.com/docker/toolbox/releases)
 
-    따로 커맨드라인으로 실행해야 할 건 없는듯
+DockerToolbox-19.03.1.exe 클릭하여 다운로드
 
+# 2. Docker 실행
 
+# 3. Container 실행
 
 #### macOS
 
