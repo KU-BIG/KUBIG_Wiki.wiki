@@ -10,7 +10,8 @@
 4. [파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
 
 ### More
-* [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
+
+* [패키지 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Install-Packages)
 * [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
 * [GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
 
@@ -33,3 +34,4 @@
 
 * [Kaggle API](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Kaggle_API)
 * [Windows SSH Key 생성](https://github.com/KU-BIG/KUBIG_Wiki/wiki/SSH_Key_for_Windows)
+* [새 우분투에 패키지 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
