@@ -58,7 +58,7 @@
 
 #### macOS
 
-    sudo docker run -it -p 9999:9999 -v [도커에 마운트하려는 폴더]:home hyeon95y/kubig:cpu
+    sudo docker run -it -p 9999:9999 -v [도커에 마운트하려는 폴더]:/home hyeon95y/kubig:cpu
     cd home
 
 예시
