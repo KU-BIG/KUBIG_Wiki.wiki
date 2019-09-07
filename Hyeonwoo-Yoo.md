@@ -79,9 +79,9 @@
 
 # Web Scraping
 
-- [파이썬 정적 스크래핑 : BeautifulSoup](https://beomi.github.io/2017/01/20/HowToMakeWebCrawler/)  
+- [파이썬 정적 크롤링 : BeautifulSoup](https://beomi.github.io/2017/01/20/HowToMakeWebCrawler/)  
 
-- [파이썬 동적 스크래핑 : Selenium](https://beomi.github.io/2017/02/27/HowToMakeWebCrawler-With-Selenium/)
+- [파이썬 동적 크롤링 : Selenium](https://beomi.github.io/2017/02/27/HowToMakeWebCrawler-With-Selenium/)
 
 # Datasets for use
 
