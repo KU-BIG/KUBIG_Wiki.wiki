@@ -40,6 +40,16 @@
 - 좌측 하단 Docker is Running 확인한 후 
 - 명령 프롬프트 관리자 권한으로 실행
 
+추가로 설정해야하는 내용이 있습니다
+
+- Setting 클릭후, Shared Drives 클릭
+- C 클릭하여 Apply
+
+문제가 생겼어요
+
+- Reset, Restart Docker Desktop으로 재시작
+- Rest, Reset to Factory Defaults로 도커 초기화
+
 ### c. Windows 10 Home 
 
 -  Docker Toolbox 관리자 권한으로 실행
