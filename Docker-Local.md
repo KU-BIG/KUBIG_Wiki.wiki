@@ -63,7 +63,7 @@
 
 예시
 
-    sudo docker run -it -p 9999:9999 -v /Users/hyeonwooyoo/Library/Mobile\ Documents/com~apple~CloudDocs/2.\ KU/2019-2/IEEE\ Fraud\ Detection:/home hyeon95y/kubig:cpu
+    sudo docker run -it -p 9999:9999 -v /Users/hyeonwooyoo:/home hyeon95y/kubig:cpu
     cd home
 
 #### Windows
