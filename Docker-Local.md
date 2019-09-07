@@ -10,6 +10,8 @@
 ### 2) Windows
 
 [링크](https://docs.docker.com/docker-for-windows/install/)에서 서버 다운로드 후 실행
+
+시스템 정보에서 확인
    
 [Install Docker Desktop on Windows (Windows 10 Pro)](https://docs.docker.com/docker-for-windows/install/)
 
