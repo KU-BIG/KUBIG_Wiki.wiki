@@ -34,7 +34,7 @@ Docker 클릭하여 실행
 
 예시 (macOS)
 
-    sudo docker run -it -p 9999:9999
+    sudo docker run -it -p 9999:9999 -v /Users:/home hyeon95y/kubig:cpu
     cd home
 
 
