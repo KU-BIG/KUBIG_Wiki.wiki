@@ -20,9 +20,15 @@
 
     pip3 install numpy
 
-# 3. Jupyter Lab 실행
+# 3. 다시 Jupyter Lab 실행하여 사용
 
-- 패키지 설치후 다시 주피터랩을 실행하여 사용하시면 됩니다
+패키지 설치후 다시 주피터랩을 실행하여 사용하시면 됩니다
+
+    jupyter lab --ip=0.0.0.0 --port=9999 --NotebookApp.token='' --allow-root
+
+위 명령어 실행 후, 인터넷 브라우저에서 localhost:9999 로 접속
+
+    localhost:9999
 
 
 # Issues
