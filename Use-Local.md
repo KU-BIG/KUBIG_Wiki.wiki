@@ -25,14 +25,17 @@ Docker 클릭하여 실행
 
 
     docker run -it -p 9999:9999 -v [접속하려는 폴더]:/home hyeon95y/kubig:cpu
+    cd home
 
 예시 (Windows)
 
     docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
+    cd home
 
 예시 (macOS)
 
     sudo docker run -it -p 9999:9999
+    cd home
 
 
 # 3. Jupyter Lab 실행
