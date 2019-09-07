@@ -3,9 +3,7 @@
 
     Ctrl + Shift + C
 
-    Shutdown this notebook server (y/[n])?
-
-    y
+    Shutdown this notebook server (y/[n])? y
 
 
 명령 프롬프트를 사용하는 데에 익숙하지 않은 분들이 계실까봐 하나의 콘솔로 하게끔 가이드를 작성하였습니다.
