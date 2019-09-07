@@ -35,11 +35,14 @@
 
 ### b. Windows 10 Pro 
 
-- Docker Desktop 클릭하여 실행, 작업표시줄에서에 Settings 클릭후, 좌측 하단 Docker is Running 확인한 후 명령 프롬프트 실행
+- Docker Desktop 클릭하여 실행
+- 작업표시줄에서에 Settings 클릭
+- 좌측 하단 Docker is Running 확인한 후 
+- 명령 프롬프트 관리자 권한으로 실행
 
 ### c. Windows 10 Home 
 
--  Docker Toolbox 클릭하여 실행
+-  Docker Toolbox 관리자 권한으로 실행
 
 # 3. kubig:cpu container 다운받아 실행
 
