@@ -8,16 +8,20 @@ Docker 클릭하여 실행
 
 ## b. Windows 10 Pro
 
-Docker Desktop 클릭하여 실행
-작업표시줄에서에 Settings 클릭
-좌측 하단 Docker is Running 확인한 후
-명령 프롬프트 관리자 권한으로 실행
+- Docker Desktop 클릭하여 실행
+- 작업표시줄에서에 Settings 클릭
+- 좌측 하단 Docker is Running 확인한 후
+- 명령 프롬프트 관리자 권한으로 실행
 
 ## c. Windows 10 Home
 
-Docker Toolbox 관리자 권한으로 실행
+- Docker Toolbox 관리자 권한으로 실행
 
-접속방법
+
+
+# 2. kubig:cpu Container 실행
+
+실행방법
 
 
     docker run -it -p 9999:9999 -v [접속하려는 폴더]:/home hyeon95y/kubig:cpu
@@ -31,7 +35,7 @@ Docker Toolbox 관리자 권한으로 실행
     sudo docker run -it -p 9999:9999
 
 
-# 2. Jupyter Lab 실행
+# 3. Jupyter Lab 실행
 
     jupyter lab --ip=0.0.0.0 --port=9999 --NotebookApp.token='' --allow-root
 
