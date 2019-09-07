@@ -6,6 +6,7 @@
     brew install docker
 
 [링크](https://docs.docker.com/docker-for-mac/install/)에서 로그인 후 서버 다운로드, 실행
+
 [Direct Link](https://hub.docker.com/?overlay=onboarding)
 
 ## 2) Windows
@@ -15,6 +16,7 @@
 **'시스템 정보'에서 Windows 10 Pro, Windows 10 Home인지 확인**
    
 [Install Docker Desktop on Windows (Windows 10 Pro)](https://docs.docker.com/docker-for-windows/install/)
+
 [Direct Link](https://hub.docker.com/?overlay=onboarding)
 
 - 'Download from Docker Hub' 클릭하여 로그인 후 다운로드
