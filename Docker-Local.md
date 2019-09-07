@@ -15,9 +15,11 @@
    
 [Install Docker Desktop on Windows (Windows 10 Pro)](https://docs.docker.com/docker-for-windows/install/)
 
+- 'Download from Docker Hub' 클릭하여 로그인 후 다운로드
+
 [Install Docker Toolbox on Windows (Windows 10 Home을 사용하는 경우)](https://github.com/docker/toolbox/releases)
 
-DockerToolbox-19.03.1.exe 클릭하여 다운로드
+- DockerToolbox-19.03.1.exe 클릭하여 다운로드
 
 # 2. Docker 실행
 
