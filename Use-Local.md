@@ -4,7 +4,10 @@
 - macOS : Docker 클릭하여 실행
 - Windows : Docker Toolbox 클릭하여 실행
 
-    sudo docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:cpu
+
+
+    docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:cpu
+
 
 # 2. Jupyter Lab 실행
 
