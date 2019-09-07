@@ -1,10 +1,21 @@
 # 1. Docker 실행
     
 **서버를 사용하지 않고 macOS/Windows에서 도커를 사용하고자 할 경우에는 Docker 서버를 직접 켜야합니다**
-- macOS : Docker 클릭하여 실행
-- Windows 10 Pro : Doc
-- Windows 10 Home : Docker Toolbox 관리자 권한으로 실행
 
+## a. macOS
+
+Docker 클릭하여 실행
+
+## b. Windows 10 Pro
+
+Docker Desktop 클릭하여 실행
+작업표시줄에서에 Settings 클릭
+좌측 하단 Docker is Running 확인한 후
+명령 프롬프트 관리자 권한으로 실행
+
+## c. Windows 10 Home
+
+Docker Toolbox 관리자 권한으로 실행
 
 접속방법
 
