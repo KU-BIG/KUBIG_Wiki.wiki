@@ -1,23 +1,45 @@
 # KUBIG Wiki
 
 자유롭게 수정, 공유할 수 있는 위키입니다.  
-
 * [위키 작성 가이드](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Wiki-Guide)
 * [마크다운 작성 가이드](https://github.com/TeamCrazyPerformance/tcpsite/wiki/Wiki-사용법)
+* [KUBIG Templates](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Templates)
 
-# New to KUBIG?
-* [1. VM 인스턴트 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
-* [2. 패키지 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
-* [3. 파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
-* [4. GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
+----
+### Local Setup Guide
+* [Local에서 Docker 설치하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
+* [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Use-Local)
+
+----
+
+### More
+
+* [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Install-Packages)
+* [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
+* [GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
+
+----
+### GCP Setup Guide
+1. [VM 인스턴트 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
+2. [Docker 설치, 이미지 내려받기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Setup-Guide)
+3. [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/How-To-Use)
+4. [파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
 
 
 
-# Personal
+
+----
+### Personal
 * [Hyeonwoo Yoo](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Hyeonwoo-Yoo)
 * ...
 
-
-# KUBIG_Staff
+----
+### KUBIG_Staff
 * [For staff only](https://github.com/hyeon95y/KUBIG_Staff)
 
+----
+### Draft
+
+* [Kaggle API](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Kaggle_API)
+* [Windows SSH Key 생성](https://github.com/KU-BIG/KUBIG_Wiki/wiki/SSH_Key_for_Windows)
+* [새 우분투에 패키지 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
