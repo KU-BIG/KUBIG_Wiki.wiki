@@ -3,11 +3,11 @@
 * [마크다운 작성 가이드](https://github.com/TeamCrazyPerformance/tcpsite/wiki/Wiki-사용법)
 
 ----
-### GCP Setup Guide
-1. [VM 인스턴트 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
-2. [Docker 설치, 이미지 내려받기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Setup-Guide)
-3. [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/How-To-Use)
-4. [파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
+### Local Setup Guide
+* [Local에서 Docker 설치하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
+* [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Use-Local)
+
+----
 
 ### More
 
@@ -16,9 +16,14 @@
 * [GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
 
 ----
-### Local Setup Guide
-* [Local에서 Docker 설치하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Local)
-* [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Use-Local)
+### GCP Setup Guide
+1. [VM 인스턴트 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
+2. [Docker 설치, 이미지 내려받기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Setup-Guide)
+3. [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/How-To-Use)
+4. [파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
+
+
+
 
 ----
 ### Personal
