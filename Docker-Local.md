@@ -29,7 +29,7 @@
 
 - macOS : Docker 클릭하여 실행
 
-- Windows 10 Pro : Docker Desktop 클릭하여 실행
+- Windows 10 Pro : Docker Desktop 클릭하여 실행, 명령 프롬프트 실행
 
 - Windows 10 Home : Docker Toolbox 클릭하여 실행
 
@@ -42,5 +42,5 @@
 
 #### Windows
 
-    sudo docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
+    docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
     cd home
