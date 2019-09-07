@@ -1,13 +1,13 @@
 # 1. Docker 설치
 
-### 2) macOS
+### 1) macOS
 [Docker 설치 - mac편](https://kamang-it.tistory.com/entry/Docker-설치-Mac편)
 
     brew install docker
 
 [링크](https://docs.docker.com/docker-for-mac/install/)에서 로그인 후 서버 다운로드, 실행
 
-### 3) Windows
+### 2) Windows
 
 [링크](https://docs.docker.com/docker-for-windows/install/)에서 서버 다운로드 후 실행
    
