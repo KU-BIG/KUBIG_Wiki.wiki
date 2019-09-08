@@ -1,5 +1,6 @@
-# [이상수님 슬라이드 : 이제는, 딥러닝 개발환경도 Docker로 올려보자!!
-](http://moducon.kr/2018/wp-content/uploads/sites/2/2018/12/leesangsoo_slide.pdf)
+ [이상수님 슬라이드 : 이제는, 딥러닝 개발환경도 Docker로 올려보자!!](http://moducon.kr/2018/wp-content/uploads/sites/2/2018/12/leesangsoo_slide.pdf)
+
+[Docker를 활용한 deep learning 개발 환경 구축](http://haanjack.github.io/docker/2017/12/01/nvidia-docker-ngc.html)
 
 # 1. Docker 설치
 
