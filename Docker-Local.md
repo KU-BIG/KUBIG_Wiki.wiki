@@ -1,3 +1,6 @@
+# [이상수님 슬라이드 : 이제는, 딥러닝 개발환경도 Docker로 올려보자!!
+](http://moducon.kr/2018/wp-content/uploads/sites/2/2018/12/leesangsoo_slide.pdf)
+
 # 1. Docker 설치
 
 ## 1) macOS
