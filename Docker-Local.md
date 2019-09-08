@@ -1,8 +1,15 @@
- [이상수님 슬라이드 : 이제는, 딥러닝 개발환경도 Docker로 올려보자!!](http://moducon.kr/2018/wp-content/uploads/sites/2/2018/12/leesangsoo_slide.pdf)
+# 1. Docker 설명
+[초보를 위한 도커 안내서 - 도커란 무엇인가?](https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html)
+  
+[이상수님 슬라이드 : 이제는, 딥러닝 개발환경도 Docker로 올려보자!!](http://moducon.kr/2018/wp-content/uploads/sites/2/2018/12/leesangsoo_slide.pdf)
 
 [Docker를 활용한 deep learning 개발 환경 구축](http://haanjack.github.io/docker/2017/12/01/nvidia-docker-ngc.html)
 
-# 1. Docker 설치
+# 2. Docker 설치
+
+[초보를 위한 도커 안내서 - 설치하고 컨테이너 실행하기](https://subicura.com/2017/01/19/docker-guide-for-beginners-2.html)  
+
+[Pytorch/Tensorflow를 위한 Docker 시작하기](https://www.quantumdl.com/entry/PyTorchTensorflow를-위한-Docker-시작하기)
 
 ## 1) macOS
 [Docker 설치 - mac편](https://kamang-it.tistory.com/entry/Docker-설치-Mac편)
@@ -31,7 +38,7 @@
 
 - DockerToolbox-19.03.1.exe 클릭하여 다운로드
 
-# 2. Docker 실행
+# 3. Docker 실행
 
 ### a. macOS 
 
@@ -58,7 +65,7 @@
 
 -  Docker Toolbox 관리자 권한으로 실행
 
-# 3. kubig:cpu container 다운받아 실행
+# 4. kubig:cpu container 다운받아 실행
 
 #### macOS
 
