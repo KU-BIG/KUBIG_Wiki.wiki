@@ -5,6 +5,7 @@
 - [본격 macOS에 개발 환경 구축하기](https://subicura.com/2017/11/22/mac-os-development-environment-setup.html)
 - [Jupyter Lab : Evolution of the Jupyter Notebook](https://towardsdatascience.com/jupyter-lab-evolution-of-the-jupyter-notebook-5297cacde6b)
 - [vim에 매료되다](http://blog.weirdx.io/post/55992?fbclid=IwAR1eXk1NhfP7tfvu7lm02jBhDimTwLQ_BgO5_pp_nSgKDk0FK87UKvJ0o-k)
+- [Linux 다뤄보는 문과생](https://sacko.tistory.com/26?category=637985)
 
 # Statistics
 - [Mathematics for Machine Learning](https://mml-book.github.io/?fbclid=IwAR05ao3e5NZLi4lDlrO-EobbnxhD20KL5tzgtJ0y0BR_uQmfjbwubgStOpw)
