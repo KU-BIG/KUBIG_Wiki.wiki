@@ -5,3 +5,8 @@
 * [GitHub Desktop Simple Guide](https://github.com/KU-BIG/KUBIG_Wiki/blob/master/pdf/github_desktop_simple_guide.pdf)  
 * [KUBIG GitHub Desktop Tutorial](https://github.com/KU-BIG/KUBIG_Wiki/blob/master/pdf/KUBIG_GITHUB_TUTORIAL.pdf)  
 * [GitHub Desktop 기본 설치 및 사용법](https://poppy-leni.tistory.com/entry/GitHub-DeskTop-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95?category=625632)  
+
+## Use
+
+- [게임으로 깃허브 브랜칭 배우기](https://learngitbranching.js.org/)
+- [좋은 git 커밋 메시지를 작성하기 위한 7가지 약속](https://meetup.toast.com/posts/106?fbclid=IwAR0bUwhuKa-SnEgL7pqSLpWOsieiOzm1K-_gDMjVfUHGfwvJOTfxaO-5O3A)
