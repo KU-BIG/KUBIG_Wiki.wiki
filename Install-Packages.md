@@ -28,6 +28,22 @@
 
     localhost:9999
 
+# 3. 변경사항 이미지에 반영하기
+
+[How to update a docker image with new changes](https://www.crybit.com/how-to-update-a-docker-image-with-new-changes/)
+
+현재 Container의 ID 확인
+
+    sudo docker ps -a
+
+업데이트
+
+    sudo docker commit [OPTIONS] [CONTAINER_ID] [REPOSITORY[:TAG]]
+
+예시
+
+    sudo docker commit 782ce39021a0 hyeon95y/kubig:cpu
+
 
 # Issues
 
