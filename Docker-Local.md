@@ -17,7 +17,7 @@
 
 **'시스템 정보'에서 Windows 10 Pro, Windows 10 Home인지 확인**
 
-### a. Windows 10 Pro
+### a. Windows 10 Pro, Enterprise, or Education
 
 [Install Docker Desktop on Windows](https://docs.docker.com/docker-for-windows/install/)
 
