@@ -34,12 +34,34 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
     cd home
 
 **hyeon95y/kubig:cpu는 이미지 이름이므로, 본인이 사용중인 아이디와 관계없이 hyeon95y/kubig:cpu로 넣어주셔야 합니다.**
-
+--------------------------------------------
 #### Error : port is already allocated.  
 Docker 설치 도중 네트워크가 끊겨지면서 docker 설치의 오류가 나게 되면서 다음과 같은 문제가 발생했습니다.  
 <p align="center">
   <img width=800 src="https://user-images.githubusercontent.com/33321949/64486126-1442de80-d264-11e9-87fb-198fb97a57f6.png">
 </p>  
-
+#### 컨테이너 리스트 확인
     sudo docker ps -a
+
+<p align="center">
+  <img width=800 src="https://user-images.githubusercontent.com/33321949/64486204-05106080-d265-11e9-9f8c-1f04be492319.png">
+</p> 
+
+#### 문제있는 컨테이너 삭제
+    sudo docker rm [컨테이너 id]
+#### 모든 컨테이너 삭제
+    sudo docker rm 'docker ps -a -q'
+
+위의 커맨드로 컨테이너가 삭제가 안 된다면 아래와 같이 하세요.  
+#### 이미지 리스트 확인
+    sudo docker images
+
+<p align="center">
+  <img width=800 src="https://user-images.githubusercontent.com/33321949/64486211-122d4f80-d265-11e9-830b-45b74584ce11.png">
+</p> 
+
+#### 문제있는 이미지 삭제
+    sudo docker rmi -f [이미지 id]
+
+이후 Containter 설치를 실행하시면 됩니다.
 
