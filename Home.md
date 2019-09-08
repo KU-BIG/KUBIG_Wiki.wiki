@@ -15,8 +15,9 @@
 ## More
 
 * [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Install-Packages)
-* [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
 * [GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
+* [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
+
 
 ----
 ## Google Cloud Platform Setup Guide
