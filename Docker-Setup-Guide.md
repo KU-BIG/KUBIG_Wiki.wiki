@@ -62,6 +62,8 @@ Docker 설치 도중 네트워크가 끊겨지면서 docker 설치의 오류가 
 
 #### 문제있는 이미지 삭제
     sudo docker rmi -f [이미지 id]
+위의 상황에서는 다음과 같이 하시면 됩니다.
+    sudo docker rmi -f 2bca4a7dbd7e
 
 이후 Containter 설치를 실행하시면 됩니다.
 
