@@ -86,3 +86,6 @@
 
     sudo docker push hyeon95y/kubig:3
     
+# 3. 그 외 (Docker 이미지 확인, 삭제 등)
+
+[링크](https://brunch.co.kr/@hopeless/10)
