@@ -38,5 +38,8 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 #### Error : port is already allocated.  
 Docker 설치 도중 네트워크가 끊겨지면서 docker 설치의 오류가 나게 되면서 다음과 같은 문제가 발생했습니다.  
 <p align="center">
-  <img width=300 src="https://user-images.githubusercontent.com/33321949/64486126-1442de80-d264-11e9-87fb-198fb97a57f6.png">
-</p>
+  <img width=800 src="https://user-images.githubusercontent.com/33321949/64486126-1442de80-d264-11e9-87fb-198fb97a57f6.png">
+</p>  
+
+    sudo docker ps -a
+
