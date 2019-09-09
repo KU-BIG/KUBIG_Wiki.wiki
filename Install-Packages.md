@@ -28,9 +28,11 @@
 
     localhost:9999
 
-# 3. 변경사항 이미지에 반영하기
+# 4. 변경사항 이미지에 반영하기
 
 [How to update a docker image with new changes](https://www.crybit.com/how-to-update-a-docker-image-with-new-changes/)
+
+새 터미널(명령프롬프트)을 열고, 
 
 현재 Container의 ID 확인
 
