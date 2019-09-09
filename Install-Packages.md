@@ -38,7 +38,7 @@
 
 업데이트
 
-    sudo docker commit [OPTIONS] [CONTAINER_ID] [REPOSITORY[:TAG]]
+    sudo docker commit [CONTAINER_ID] [REPOSITORY[:TAG]]
 
 예시
 
