@@ -114,3 +114,22 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 항목
 ### 예시
 
     ssh -L 9999:localhost:9999 -i C:\.ssh\rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
+
+#### Error : The authenticity of host ~~~ can't be established
+
+<p align="center">
+  <img width=800 src="https://user-images.githubusercontent.com/33321949/64519213-af07ef80-d32e-11e9-8986-e63a95cdfbb9.PNG">
+</p>
+
+위와 같은 상황이 일어났을 때는 당황하지 말고 yes를 치시면 됩니다.
+
+<p align="center">
+  <img width=800 src="https://user-images.githubusercontent.com/33321949/64519450-1756d100-d32f-11e9-99d8-aa5a6d233ba5.PNG">
+</p>
+
+Enter passphrase for key ~~~ : 에 보이지 않는 비밀번호를 치시면 됩니다.  
+위의 사진에서는 비밀번호를 두 번 틀려서 저렇게 되었습니다.
+
+#### Error
+혹시 이렇게 해도 접속이 안된다면 /.ssh 폴더에 들어가서 key 파일을 날린 후,  
+다시 key를 받아서 SSH키를 등록시키기 바랍니다.
