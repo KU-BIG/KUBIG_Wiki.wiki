@@ -29,7 +29,7 @@ Compute Engine -> VM 인스턴스 -> 인스턴스 체크 -> 시작
     
     sudo docker run -it -p 9999:9999 -v ~:/home hyeon95y/kubig:cpu
 
-*port9999 exists와 같은 에러 메시지가 나타나면 VM 인스턴스를 끄고 재시작하세요!*
+**port9999 exists와 같은 에러 메시지가 나타나면 VM 인스턴스를 끄고 재시작하세요!**
 
 # 4. Jupyter Lab 실행
 
