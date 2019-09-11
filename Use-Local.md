@@ -37,6 +37,9 @@ Docker 클릭하여 실행
     sudo docker run -it -p 9999:9999 -v /Users:/home hyeon95y/kubig:cpu
     cd home
 
+**도커 컨테이너를 실행할때, 자원을 제어해주지 않으면 도커가 머신의 자원을 100% 활용하지 않는 것이 디폴트로 되어있는 것 같습니다. 머신의 자원을 100% 활용하고 싶다면 cpu 코어수, 메모리를 직접 지정해줘야 하는것 같습니다**
+[관련 링크](https://www.youtube.com/watch?v=OBbUrspC4YU)
+
 
 # 3. Jupyter Lab 실행
 
