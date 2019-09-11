@@ -40,6 +40,9 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 **hyeon95y/kubig:cpu는 이미지 이름이므로, 본인이 사용중인 아이디와 관계없이 hyeon95y/kubig:cpu로 넣어주셔야 합니다.**
 
+**도커 컨테이너를 실행할때, 자원을 제어해주지 않으면 도커가 머신의 자원을 100% 활용하지 않는 것이 디폴트로 되어있는 것 같습니다. 머신의 자원을 100% 활용하고 싶다면 cpu 코어수, 메모리를 직접 지정해줘야 하는것 같습니다**
+[관련 링크](https://www.youtube.com/watch?v=OBbUrspC4YU)
+
 --------------------------------------------
 
 #### Error : port is already allocated.  
@@ -83,4 +86,3 @@ Docker 설치 도중 네트워크가 끊겨져 docker 설치에 오류가 나게
     sudo docker rmi -f 2bca4a7dbd7e
 
 이후 Container 설치를 실행하시면 됩니다.
-
