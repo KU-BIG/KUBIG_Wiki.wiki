@@ -30,4 +30,12 @@
 
 ## 10. Boosting
 - [Boosting material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/10.%20Boosting.pdf)
+
+### Boosting & Overfitting 
+**Bagging Decreases Variance, while Boosting decreases bias**
+- [Why Boosting Doesn't Overfit](https://jeremykun.com/2015/09/21/the-boosting-margin-or-why-boosting-doesnt-overfit/)
+- [Does ensembling cause overfitting?](https://stats.stackexchange.com/questions/20714/does-ensembling-boosting-cause-overfitting)
+- [Quora : Why is the boosting algorithm robust to overfitting](https://www.quora.com/Why-is-the-boosting-algorithm-robust-to-overfitting)
+
+
 - [xgboost in R](https://m.blog.naver.com/PostView.nhn?blogId=tjdudwo93&logNo=221071886633&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
