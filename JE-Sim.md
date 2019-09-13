@@ -21,5 +21,5 @@
 - [Scikit Learn : plot precision recall](https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html)
 
 ### 5.3.2 Evaluation of Regression
--[SST=SSR+SSE](https://stats.stackexchange.com/questions/207841/why-is-sst-sse-ssr-one-variable-linear-regression)
--[Regression error metrics](https://partrita.github.io/posts/regression-error/)
+- [SST=SSR+SSE](https://stats.stackexchange.com/questions/207841/why-is-sst-sse-ssr-one-variable-linear-regression)
+- [Regression error metrics](https://partrita.github.io/posts/regression-error/)
