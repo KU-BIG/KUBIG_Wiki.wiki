@@ -32,6 +32,7 @@
 ----
 ## Personal
 * [Hyeonwoo Yoo](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Hyeonwoo-Yoo)
+* [JE Sim](https://github.com/KU-BIG/KUBIG_Wiki/wiki/JE-Sim)
 * ...
 
 ----
