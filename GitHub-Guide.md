@@ -6,6 +6,9 @@
 * [KUBIG GitHub Desktop Tutorial](https://github.com/KU-BIG/KUBIG_Wiki/blob/master/pdf/KUBIG_GITHUB_TUTORIAL.pdf)  
 * [GitHub Desktop 기본 설치 및 사용법](https://poppy-leni.tistory.com/entry/GitHub-DeskTop-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95?category=625632)  
 
+## GitHub with cmd / terminal
+- [깃허브 터미널 사용법 목록](https://recoveryman.tistory.com/category/Github%20%EC%82%AC%EC%9A%A9%EB%B2%95?page=3)
+
 ## Use
 
 - [게임으로 깃허브 브랜칭 배우기](https://learngitbranching.js.org/)
