@@ -22,3 +22,12 @@
 ### 5.3.2 Evaluation of Regression
 - [SST=SSR+SSE](https://stats.stackexchange.com/questions/207841/why-is-sst-sse-ssr-one-variable-linear-regression)
 - [Regression error metrics](https://partrita.github.io/posts/regression-error/)
+
+
+## 9. Bagging & Random Forest
+- [Bagging & Random Forest material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/09.%20Bagging%20%26%20Random%20Forest.pdf)
+- [Bagging과 Boosting 그리고 Stacking](https://swalloow.github.io/bagging-boosting)
+
+## 10. Boosting
+- [Boosting material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/10.%20Boosting.pdf)
+- [xgboost in R](https://m.blog.naver.com/PostView.nhn?blogId=tjdudwo93&logNo=221071886633&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
