@@ -12,12 +12,11 @@
 ### 5.2 Underfitting vs. Overfitting
 - [오버피팅 및 언더피팅 이해 및 극복하기](https://nittaku.tistory.com/289)
 
-### 5.3.1.1 Precision and Recall
+### 5.3. Evaluation Metric
+### 5.3.1 Classification
 - [Wikipedia : Precision and recall](https://en.wikipedia.org/wiki/Precision_and_recall#Precision)
 #### m-estimate, Laplace  
 - [Evaluating Probability Estimates from Decision Trees](https://pdfs.semanticscholar.org/bc02/6fa01bb32e3e2c4fd1bf8c005319a0daf4ea.pdf)
-
-### 5.3.1.3 Precision-Recall Curve
 - [Scikit Learn : plot precision recall](https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html)
 
 ### 5.3.2 Evaluation of Regression
