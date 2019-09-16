@@ -1,3 +1,6 @@
+# Archived Links
+* [스크랩한 자료들들](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Hyeonwoo-Yoo-Scrapped)
+
 # Using Linux
 
 - [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line/blob/master/README-ko.md?fbclid=IwAR2H5XaunweBduRZ9UQm_pMdiQBlhD5PaIrC4nYeeU8lK4-nUqpVs9O0cEU)
