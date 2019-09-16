@@ -34,6 +34,7 @@
 * [Analysis](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Analysis)
 * [CheatSheet](https://github.com/KU-BIG/KUBIG_Wiki/wiki/CheatSheet)
 * [Tutorial for Packages](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Packages)
+* [Outside Lecture](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Outside_Lecture)
 * [Intro to DL](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Deep_Learning)
 * [Intro to RL](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Reinforcement_Learning)
 * [Web Scrapping](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Web_Scrapping)
