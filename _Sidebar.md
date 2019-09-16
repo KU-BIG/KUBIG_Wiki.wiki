@@ -27,7 +27,6 @@
 ## Archiving
 * [EDA](https://github.com/KU-BIG/KUBIG_Wiki/wiki/EDA)
 * [Using Linux](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Using_Linux)
-* [Using GitHub](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Github)
 * [Information Theory](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Information_Theory)
 * [Reading Papers](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Reading_Papers)
 * [AutoML](https://github.com/KU-BIG/KUBIG_Wiki/wiki/AutoML)
