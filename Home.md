@@ -28,9 +28,10 @@
 
 
 ----
-## 주제별 아카이빙
+## Archiving
 * [EDA](https://github.com/KU-BIG/KUBIG_Wiki/wiki/EDA)
-* [Linux 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Using_Linux)
+* [Using Linux](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Using_Linux)
+* [Using GitHub](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Github)
 * [Information Theory](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Information_Theory)
 * [Reading Papers](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Reading_Papers)
 * [AutoML](https://github.com/KU-BIG/KUBIG_Wiki/wiki/AutoML)
@@ -39,7 +40,6 @@
 * [Tutorial for Packages](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Packages)
 * [Intro to DL](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Deep_Learning)
 * [Intro to RL](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Reinforcement_Learning)
-* [Using GitHub](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Github)
 * [Web Scrapping](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Web_Scrapping)
 * [Datasets](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Datasets)
 * [ML](https://github.com/KU-BIG/KUBIG_Wiki/wiki/ML)
