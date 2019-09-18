@@ -1,48 +1,47 @@
 KUBIG Session과 관련된 추가 자료 입니다.  
 
 **Contents**
-> 01. [Machine Learning](#1.-machine-learning)    
-> 02. [Preprocessing](#2.-preprocessing)   
-> 03. [Modeling](#3)   
-> 04. [Cross Validation](#4.-cross-validation)   
-> 05. [Evaluation](#5.-evaluation)   
-> 06. [Regression](#6.-regression)   
-> 07. [Regularized Regression](#7.-regularized-regression) 
-> 08. [Decision Tree](#8.-decision-tree)   
-> 09. [Bagging & Random Forest](#9.-bagging-&-random-forest)   
-> 10. [Boosting](#10.-boosting)   
-> 11. [NN Intro](#11.-nn-intro)   
-> 12. [Training Neural Network](#12.-training-neural-network)   
-> 13. [Distance K-means](#13.-distance-k-means)   
-> 14. [Hierarchical Clustering](#14.-hierarchical-clustering)   
-> 15. [Density based Clustering](#15.-density-based-clustering)   
+> 01. [Machine Learning](#1.machine_learning)    
+> 02. [Preprocessing](#2.preprocessing)   
+> 03. [Modeling](#3.modeling)   
+> 04. [Cross Validation](#4.cross_validation)   
+> 05. [Evaluation](#5._evaluation)   
+> 06. [Regression](#6._regression)   
+> 07. [Regularized Regression](#7._regularized_regression) 
+> 08. [Decision Tree](#8._decision_tree)   
+> 09. [Bagging & Random Forest](#9._bagging_&_random_forest)   
+> 10. [Boosting](#10._boosting)   
+> 11. [NN Intro](#11._nn_intro)   
+> 12. [Training Neural Network](#12._training_neural_network)   
+> 13. [Distance K-means](#13.-distance_k-means)   
+> 14. [Hierarchical Clustering](#14._hierarchical-_clustering)   
+> 15. [Density based Clustering](#15._density-based_clustering)   
 
 
-
+<a name="1.machine_learning"></a>
 ## 1. Machine Learning
 - [Machine Learning material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/01.%20Machine%20Learning.pdf)
 
 ----
-
+<a name="2.preprocessing"></a>
 ## 2. Preprocessing
 - [Preprocessing material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/02.%20Preprocessing.pdf)
 
 
 ----
-<a name=3>
+<a name="3.modeling"></a>
 ## 3. Modeling
-</a>
 - [Modeling material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/03.%20Modeling.pdf)
 - [Objective vs. Cost vs. Loss vs. Error Function](http://primo.ai/index.php?title=Objective_vs._Cost_vs._Loss_vs._Error_Function)
 
 ----
-
+<a name="4.cross_validation"></a>
 ## 4. Cross Validation
 - [Cross Validation material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/04.%20Cross%20Validation.pdf)
 - [Validating Time Series Forecasting Model](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Forecasting-Time-Series)
 
 ----
-
+<a name="5.evaluation"></a>
 ## 5. Evaluation
 - [Evaluation material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/05.%20Evaluation.pdf)
 ### 5.1 Bias-Variance trade off
@@ -69,29 +68,29 @@ KUBIG Session과 관련된 추가 자료 입니다.
 - [Regression error metrics](https://partrita.github.io/posts/regression-error/)
 
 ----
-
+<a name="6.regression"></a>
 ## 6. Regression
 - [Regression material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/06.%20Regression.pdf)
 
 ----
-
+<a name="7.regularized_regression"></a>
 ## 7. Regularized Regression
 - [Regularized Regression material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/07.%20Regularized%20Regression.pdf)
 
 ----
-
+<a name="8.decision_tree"></a>
 ## 8. Decision Tree
 - [Decision Tree material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/08.%20Decision%20Tree.pdf)
 
 ----
-
+<a name="9.bagging&random_forest"></a>
 ## 9. Bagging & Random Forest
 - [Bagging & Random Forest material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/09.%20Bagging%20%26%20Random%20Forest.pdf)
 - [Bagging과 Boosting 그리고 Stacking](https://swalloow.github.io/bagging-boosting)
 
 
 ----
-
+<a name="10.boosting"></a>
 ## 10. Boosting
 - [Boosting material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/10.%20Boosting.pdf)
 
@@ -105,27 +104,27 @@ KUBIG Session과 관련된 추가 자료 입니다.
 - [xgboost in R](https://m.blog.naver.com/PostView.nhn?blogId=tjdudwo93&logNo=221071886633&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
 
 ----
-
+<a name="11.nn_intro"></a>
 ## 11. NN Intro
 - [NN Intro material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/11.%20NN%20Intro.pdf)
 
 ----
-
+<a name="12.training_neural_network"></a>
 ## 12. Training Neural Network
 - [Training Neural Network material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/12.%20Training%20Neural%20Network.pdf)
 
 ----
-
+<a name="13.distance_k-means"></a>
 ## 13. Distance K-means
 - [Distance K-means material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/13.%20Distance%20K-means.pdf)
 
 ----
-
+<a name="14.hierarchical_clustering"></a>
 ## 14. Hierarchical Clustering
 - [Hierarchical Clustering material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/14.%20Hierarchical%20Clustering.pdf)
 
 ----
-
+<a name="15.density_based_clustering"></a>
 ## 15. Density based Clustering
 - [Density Based Clustering material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/15.%20Density%20based%20Clustering.pdf)
 
