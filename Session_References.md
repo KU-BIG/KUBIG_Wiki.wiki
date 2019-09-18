@@ -1,4 +1,6 @@
-||Contents||
+KUBIG Session과 관련된 추가 자료 입니다.  
+
+|Contents|
 
 
 
