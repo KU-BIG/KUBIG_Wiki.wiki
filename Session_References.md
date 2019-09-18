@@ -104,7 +104,7 @@
 
 ----
 
-## 15. Density Based Clustering
-- [Density Based Clustering material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/15.%20Density%20Based%20Clustering.pdf)
+## 15. Density based Clustering
+- [Density Based Clustering material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/15.%20Density%20based%20Clustering.pdf)
 
 ----
