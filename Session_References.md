@@ -95,13 +95,16 @@
 ----
 
 ## 13. Distance K-means
+- [Distance K-means material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/13.%20Distance%20K-means.pdf)
 
 ----
 
 ## 14. Hierarchical Clustering
+- [Hierarchical Clustering material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/14.%20Hierarchical%20Clustering.pdf)
 
 ----
 
 ## 15. Density Based Clustering
+- [Density Based Clustering material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/15.%20Density%20Based%20Clustering.pdf)
 
 ----
