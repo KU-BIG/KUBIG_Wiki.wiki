@@ -28,7 +28,7 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
     cd home
 
 - 저희가 주로 사용하는 패키지를 모두 셋업해둔 이미지입니다.
-    - 셋업된 패키지 목록은 [도커 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)의 스크립트 작성에 있습니다.
+    - 패키지 목록은 [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images) 스크립트 작성에 있습니다.
 - 따로 환경설정을 할 필요없이, 도커를 실행하면 바로 데이터분석을 할 수 있게 준비해두었습니다.
 - 처음 쓰시는 분도 이해하기 쉽게 도커를 실행하고자 하는 폴더라고 써두었는데, 실제로는 마운트하는 것입니다.
 
