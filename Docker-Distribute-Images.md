@@ -48,6 +48,7 @@
     RUN         pip3 install matplotlib
     RUN         pip3 install seaborn
     RUN         pip3 install GPyOpt
+    RUN         pip3 install vecstack
 
     # 4. Install Packages (CPU Build)
     RUN         pip3 install xgboost
