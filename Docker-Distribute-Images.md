@@ -93,6 +93,10 @@
 ### 예시
 
     sudo docker push hyeon95y/kubig:3
+
+### 컨테이너의 변경사항 이미지에 반영
+
+    sudo docker commit [container id] [image name]
     
 # 3. 그 외 (Docker 이미지 확인, 삭제 등)
 
