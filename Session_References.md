@@ -1,22 +1,21 @@
 KUBIG Session과 관련된 추가 자료 입니다.  
 
-| *Contents* |
-|----------|  
-| 01. [Machine Learning](#1.-machine-learning) |   
-| 02. [Preprocessing](#2.-preprocessing) |  
-| 03. [Modeling](#-3.-Modeling) |  
-| 04. [Cross Validation](#4.-cross-validation) |  
-| 05. [Evaluation](#5.-evaluation) |  
-| 06. [Regression](#6.-regression) |  
-| 07. [Regularized Regression](#7.-regularized-regression) |
-| 08. [Decision Tree](#8.-decision-tree) |  
-| 09. [Bagging & Random Forest](#9.-bagging-&-random-forest) |  
-| 10. [Boosting](#10.-boosting) |  
-| 11. [NN Intro](#11.-nn-intro) |  
-| 12. [Training Neural Network](#12.-training-neural-network) |  
-| 13. [Distance K-means](#13.-distance-k-means) |  
-| 14. [Hierarchical Clustering](#14.-hierarchical-clustering) |  
-| 15. [Density based Clustering](#15.-density-based-clustering) |  
+*Contents*
+> 01. [Machine Learning](#1.-machine-learning)    
+> 02. [Preprocessing](#2.-preprocessing)   
+> 03. [Modeling](#-3.-Modeling)   
+> 04. [Cross Validation](#4.-cross-validation)   
+> 05. [Evaluation](#5.-evaluation)   
+> 06. [Regression](#6.-regression)   
+> 07. [Regularized Regression](#7.-regularized-regression) 
+> 08. [Decision Tree](#8.-decision-tree)   
+> 09. [Bagging & Random Forest](#9.-bagging-&-random-forest)   
+> 10. [Boosting](#10.-boosting)   
+> 11. [NN Intro](#11.-nn-intro)   
+> 12. [Training Neural Network](#12.-training-neural-network)   
+> 13. [Distance K-means](#13.-distance-k-means)   
+> 14. [Hierarchical Clustering](#14.-hierarchical-clustering)   
+> 15. [Density based Clustering](#15.-density-based-clustering)   
 
 
 
