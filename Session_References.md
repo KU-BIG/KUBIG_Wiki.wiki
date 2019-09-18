@@ -1,21 +1,21 @@
 KUBIG Session과 관련된 추가 자료 입니다.  
 
-**Contents**
+## Contents
 > 01. [Machine Learning](#1.machine_learning)    
 > 02. [Preprocessing](#2.preprocessing)   
 > 03. [Modeling](#3.modeling)   
 > 04. [Cross Validation](#4.cross_validation)   
-> 05. [Evaluation](#5._evaluation)   
-> 06. [Regression](#6._regression)   
-> 07. [Regularized Regression](#7._regularized_regression) 
-> 08. [Decision Tree](#8._decision_tree)   
-> 09. [Bagging & Random Forest](#9._bagging_&_random_forest)   
-> 10. [Boosting](#10._boosting)   
-> 11. [NN Intro](#11._nn_intro)   
-> 12. [Training Neural Network](#12._training_neural_network)   
-> 13. [Distance K-means](#13.-distance_k-means)   
-> 14. [Hierarchical Clustering](#14._hierarchical-_clustering)   
-> 15. [Density based Clustering](#15._density-based_clustering)   
+> 05. [Evaluation](#5.evaluation)   
+> 06. [Regression](#6.regression)   
+> 07. [Regularized Regression](#7.regularized_regression) 
+> 08. [Decision Tree](#8.decision_tree)   
+> 09. [Bagging & Random Forest](#9.bagging_&_random_forest)   
+> 10. [Boosting](#10.boosting)   
+> 11. [NN Intro](#11.nn_intro)   
+> 12. [Training Neural Network](#12.training_neural_network)   
+> 13. [Distance K-means](#13.distance_k-means)   
+> 14. [Hierarchical Clustering](#14.hierarchical-_clustering)   
+> 15. [Density based Clustering](#15.density-based_clustering)   
 
 
 <a name="1.machine_learning"></a>
