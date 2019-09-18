@@ -1,3 +1,8 @@
+## 3. Modeling
+- [Objective vs. Cost vs. Loss vs. Error Function](http://primo.ai/index.php?title=Objective_vs._Cost_vs._Loss_vs._Error_Function)
+
+
+
 ## 5. Evaluation
 - [Evaluation material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/05.%20Evaluation.pdf)
 ### 5.1 Bias-Variance trade off
