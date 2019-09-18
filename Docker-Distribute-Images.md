@@ -32,8 +32,8 @@
     RUN         pip3 install kaggle
     
     # 2. Install Jupyter Extension
-    RUN         pip3 install jupyterlab
     RUN         pip3 install jupyter
+    RUN         pip3 install jupyterlab
     RUN         pip3 install ipywidgets
     RUN         jupyter nbextension enable --py widgetsnbextension   
     RUN         apt-get -y install nodejs npm
