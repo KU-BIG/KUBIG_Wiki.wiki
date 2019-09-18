@@ -23,15 +23,22 @@
     MAINTAINER  hyeon95y@gmail.com
     RUN         apt-get -y update
 
-    # 2. Install pip3, Jupyter, unzip, kaggle
+    # 2. Install pip3, unzip, kaggle
     RUN         apt-get -y install python3-pip
     RUN         apt-get -y install unzip
     RUN         apt-get -y install git
     RUN         apt-get -y install screen
     RUN         apt-get -y install htop
     RUN         pip3 install kaggle
+    
+    # 2. Install Jupyter Extension
     RUN         pip3 install jupyterlab
     RUN         pip3 install jupyter
+    RUN         pip3 install ipywidgets
+    RUN         jupyter nbextension enable --py widgetsnbextension   
+    RUN         apt-get -y install nodejs npm
+    RUN         ln -s /usr/bin/nodejs /usr/bin/node
+    RUN         jupyter labextension install @jupyter-widgets/jupyterlab-manager
 
     # 3. Install Packages for Data Science
     RUN         pip3 install numpy
