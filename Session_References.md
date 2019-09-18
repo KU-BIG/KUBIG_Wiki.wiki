@@ -1,12 +1,13 @@
 ## 1. Machine Learning
+- [Machine Learning material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/01.%20Machine_Learning.pdf)
 
 ----
 
 ## 2. Preprocessing
+- [Preprocessing material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/02.%20Preprocessing.pdf)
+
 
 ----
-
-
 
 ## 3. Modeling
 - [Modeling material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/03.%20Modeling.pdf)
