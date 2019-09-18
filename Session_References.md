@@ -1,4 +1,5 @@
 ## 3. Modeling
+- [Modeling material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/03.%20Modeling.pdf)
 - [Objective vs. Cost vs. Loss vs. Error Function](http://primo.ai/index.php?title=Objective_vs._Cost_vs._Loss_vs._Error_Function)
 
 ------------------------------------------------------------------
