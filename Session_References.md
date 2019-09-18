@@ -1,7 +1,6 @@
 KUBIG Session과 관련된 추가 자료 입니다.  
 
-| * Contents * |
-|--------------|
+## Contents
 > 01. [Machine Learning](#1.machine_learning)    
 > 02. [Preprocessing](#2.preprocessing)   
 > 03. [Modeling](#3.modeling)   
@@ -18,7 +17,7 @@ KUBIG Session과 관련된 추가 자료 입니다.
 > 14. [Hierarchical Clustering](#14.hierarchical_clustering)   
 > 15. [Density based Clustering](#15.density_based_clustering)  
 
-
+---
 <a name="1.machine_learning"></a>
 ## 1. Machine Learning
 - [Machine Learning material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/01.%20Machine%20Learning.pdf)
