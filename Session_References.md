@@ -107,6 +107,7 @@ KUBIG Session과 관련된 추가 자료 입니다.
 <a name="11.nn_intro"></a>
 ## 11. NN Intro
 - [NN Intro material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/11.%20NN%20Intro.pdf)
+- [Progression Bars in Python](https://towardsdatascience.com/progress-bars-in-python-4b44e8a4c482)
 
 ----
 <a name="12.training_neural_network"></a>
