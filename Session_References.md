@@ -18,10 +18,10 @@ KUBIG Session과 관련된 추가 자료 입니다.
 > 15. [Density based Clustering](#15.density_based_clustering)  
 
 ---
-<a name="1.machine_learning">
+<a name="1.machine_learning"></a>
 ## 1. Machine Learning
 - [Machine Learning material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/01.%20Machine%20Learning.pdf)
-</a>
+
 ----
 <a name="2.preprocessing"></a>
 ## 2. Preprocessing
