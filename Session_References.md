@@ -4,7 +4,7 @@ KUBIG Session과 관련된 추가 자료 입니다.
 |----------|  
 | 01. [Machine Learning](#1.-machine-learning) |   
 | 02. [Preprocessing](#2.-preprocessing) |  
-| 03. [Modeling](#3.-modeling) |  
+| 03. [Modeling](#-3.-Modeling) |  
 | 04. [Cross Validation](#4.-cross-validation) |  
 | 05. [Evaluation](#5.-evaluation) |  
 | 06. [Regression](#6.-regression) |  
