@@ -1,5 +1,5 @@
 ## 1. Machine Learning
-- [Machine Learning material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/01.%20Machine_Learning.pdf)
+- [Machine Learning material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/01.%20Machine%20Learning.pdf)
 
 ----
 
@@ -16,7 +16,9 @@
 ----
 
 ## 4. Cross Validation
+- [Cross Validation material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/04.%20Cross%20Validation.pdf)
 - [Validating Time Series Forecasting Model](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Forecasting-Time-Series)
+
 ----
 
 ## 5. Evaluation
@@ -45,13 +47,19 @@
 - [Regression error metrics](https://partrita.github.io/posts/regression-error/)
 
 ----
+
 ## 6. Regression
+- [Regression material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/06.%20Regression.pdf)
 
 ----
+
 ## 7. Regularized Regression
+- [Regularized Regression material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/07.%20Regularized%20Regression.pdf)
 
 ----
+
 ## 8. Decision Tree
+- [Decision Tree material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/08.%20Decision%20Tree.pdf)
 
 ----
 
@@ -61,6 +69,7 @@
 
 
 ----
+
 ## 10. Boosting
 - [Boosting material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/10.%20Boosting.pdf)
 
@@ -74,18 +83,25 @@
 - [xgboost in R](https://m.blog.naver.com/PostView.nhn?blogId=tjdudwo93&logNo=221071886633&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
 
 ----
+
 ## 11. NN Intro
+- [NN Intro material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/11.%20NN%20Intro.pdf)
 
 ----
+
 ## 12. Training Neural Network
+- [Training Neural Network material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/12.%20Training%20Neural%20Network.pdf)
 
 ----
+
 ## 13. Distance K-means
 
 ----
+
 ## 14. Hierarchical Clustering
 
 ----
+
 ## 15. Density Based Clustering
 
 ----
