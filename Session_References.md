@@ -3,7 +3,7 @@ KUBIG Session과 관련된 추가 자료 입니다.
 **Contents**
 > 01. [Machine Learning](#1.-machine-learning)    
 > 02. [Preprocessing](#2.-preprocessing)   
-> 03. [Modeling](#-3.-Modeling)   
+> 03. [Modeling](#3)   
 > 04. [Cross Validation](#4.-cross-validation)   
 > 05. [Evaluation](#5.-evaluation)   
 > 06. [Regression](#6.-regression)   
@@ -29,8 +29,9 @@ KUBIG Session과 관련된 추가 자료 입니다.
 
 
 ----
-
+<a name=3>
 ## 3. Modeling
+</a>
 - [Modeling material](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/03.%20Modeling.pdf)
 - [Objective vs. Cost vs. Loss vs. Error Function](http://primo.ai/index.php?title=Objective_vs._Cost_vs._Loss_vs._Error_Function)
 
