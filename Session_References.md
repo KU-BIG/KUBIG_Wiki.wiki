@@ -1,6 +1,6 @@
 KUBIG Session과 관련된 추가 자료 입니다.  
 
-*Contents*
+**Contents**
 > 01. [Machine Learning](#1.-machine-learning)    
 > 02. [Preprocessing](#2.-preprocessing)   
 > 03. [Modeling](#-3.-Modeling)   
