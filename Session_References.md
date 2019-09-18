@@ -9,13 +9,13 @@ KUBIG Session과 관련된 추가 자료 입니다.
 > 06. [Regression](#6.regression)   
 > 07. [Regularized Regression](#7.regularized_regression) 
 > 08. [Decision Tree](#8.decision_tree)   
-> 09. [Bagging & Random Forest](#9.bagging_&_random_forest)   
+> 09. [Bagging & Random Forest](#9.bagging&random_forest)   
 > 10. [Boosting](#10.boosting)   
 > 11. [NN Intro](#11.nn_intro)   
 > 12. [Training Neural Network](#12.training_neural_network)   
 > 13. [Distance K-means](#13.distance_k-means)   
-> 14. [Hierarchical Clustering](#14.hierarchical-_clustering)   
-> 15. [Density based Clustering](#15.density-based_clustering)   
+> 14. [Hierarchical Clustering](#14.hierarchical_clustering)   
+> 15. [Density based Clustering](#15.density_based_clustering)   
 
 
 <a name="1.machine_learning"></a>
