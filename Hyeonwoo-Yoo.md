@@ -1,2 +1,3 @@
 # Personal
 * [Forecasting Time Series Issues](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Forecasting-Time-Series)
+* [Example Code for Interactive EDA](https://github.com/KU-BIG/KUBIG_2019_Autumn/blob/master/material/00.%20Interactive%20EDA.ipynb)
