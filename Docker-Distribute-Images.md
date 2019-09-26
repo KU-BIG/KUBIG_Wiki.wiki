@@ -31,7 +31,7 @@
     RUN         apt-get -y install htop
     RUN         pip3 install kaggle
     
-    # 2. Install Jupyter Extension
+    # 2. Install Jupyter Extensions
     RUN         pip3 install jupyter
     RUN         pip3 install jupyterlab
     RUN         pip3 install ipywidgets
@@ -39,6 +39,7 @@
     RUN         apt-get -y install nodejs npm
     RUN         ln -s /usr/bin/nodejs /usr/bin/node
     RUN         jupyter labextension install @jupyter-widgets/jupyterlab-manager
+    RUN         jupyter labextension install @jupyterlab/toc
 
     # 3. Install Packages for Data Science
     RUN         pip3 install numpy
