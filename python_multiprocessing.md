@@ -23,13 +23,15 @@ for col1 in df.columns :
 
 # Define function to process
 def save_scatter_matrix(col1, col2) :
-    if col1 != col2 :
-        plt.figure(figsize=(20, 20))
-        plt.scatter(df[col1], df[col2])
-        plt.xlabel(col1)
-        plt.ylabel(col2)
-        plt.xticks(rotation=90)
-        plt.savefig('img/scatter_matrix/%s_%s.png'%(col1, col2))
+
+    plt.figure(figsize=(20, 20))
+    plt.scatter(df[col1], df[col2])
+    plt.xlabel(col1)
+    plt.ylabel(col2)
+    plt.xticks(rotation=90)
+    plt.savefig('img/scatter_matrix/%s_%s.png'%(col1, col2))
+    pbar.update()
+
     return
 
 # Number of cores
