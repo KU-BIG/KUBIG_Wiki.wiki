@@ -23,7 +23,6 @@ for col1 in df.columns :
 
 # Define function to process
 def save_scatter_matrix(col1, col2) :
-
     plt.figure(figsize=(20, 20))
     plt.scatter(df[col1], df[col2])
     plt.xlabel(col1)
