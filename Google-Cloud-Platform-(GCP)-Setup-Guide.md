@@ -115,6 +115,9 @@ Google Cloud Platform -> Computer Engine -> 메타데이터 -> SSH 키에 항목
 
     ssh -L 9999:localhost:9999 -i C:\.ssh\rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
 
+
+#### Error : 접속은 잘 되었는데 접속 후 command를 입력할 때 sudo password를 요구하는 경우: C root directory에서 접속을 진행하면 간혹 나오는 오류입니다. 이럴때는 접속을 C root directory가 아닌 다른 directory에서 진행되면 해결됩니다.
+
 #### Error : The authenticity of host ~~~ can't be established
 
 <p align="center">
