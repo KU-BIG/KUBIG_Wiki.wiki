@@ -14,6 +14,11 @@ $ pip3 install tqdm
 ## When only one of your cores are working so hard.. just like you in your team
 ![](https://i.stack.imgur.com/gSuzr.png)
 
+type command below to check how many of your cores are working
+```
+$ htop
+```
+
 **Works must be distributed to each core**
 
 
