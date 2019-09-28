@@ -5,10 +5,18 @@
 - [Progress Bars in Python](https://towardsdatascience.com/progress-bars-in-python-4b44e8a4c482)
 - [Multiprocesing : use tqdm to display a progress bar](https://stackoverflow.com/questions/41920124/multiprocessing-use-tqdm-to-display-a-progress-bar)
 
-## Install Packages
+## Install
 ```
+$ sudo apt-get install htop
 $ pip3 install tqdm
 ```
+
+## When only one of your cores are working so hard.. just like you in your team
+![](https://i.stack.imgur.com/gSuzr.png)
+
+**Works must be distributed to each core**
+
+
 
 ## Example
 ```
@@ -44,3 +52,9 @@ with tqdm(total=len(args)) as pbar:
     pool.close()
     pool.join()
 ```
+
+## Now everyone is unhappy. Just like you :)
+![](https://i.stack.imgur.com/imAc9.png)
+
+## With Progress Bar
+![](https://raw.githubusercontent.com/tqdm/tqdm/master/images/tqdm-jupyter-1.gif)
