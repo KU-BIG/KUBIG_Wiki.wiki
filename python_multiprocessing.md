@@ -65,4 +65,5 @@ with tqdm(total=len(args)) as pbar:
 ![](https://i.stack.imgur.com/imAc9.png)
 
 ## With Progress Bar
+- with tqdm with proper code, you can check the progress and how much time is remaining to finish the job
 ![](https://raw.githubusercontent.com/tqdm/tqdm/master/images/tqdm-jupyter-1.gif)
