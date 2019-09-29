@@ -24,6 +24,9 @@ $ htop
 
 
 ## Example
+- I'd like to draw scatter plot of every possible combination of columns in the dataframe
+- Without parallel processing, only one of the cores will work to draw scatter plot, from first combination to last combination
+- Which is desired is, each core works to draw a scatterplot of different combination of columns all together, at the same time
 ```
 from tqdm import tqdm
 import matplotlib.pyplot as plt
