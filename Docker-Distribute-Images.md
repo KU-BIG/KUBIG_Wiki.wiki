@@ -40,6 +40,8 @@
     RUN         ln -s /usr/bin/nodejs /usr/bin/node
     RUN         jupyter labextension install @jupyter-widgets/jupyterlab-manager
     RUN         jupyter labextension install @jupyterlab/toc
+    RUN         apt-get -y install pandoc
+    RUN         apt-get -y install texlive-xetex
 
     # 3. Install Packages for Data Science
     RUN         pip3 install numpy
