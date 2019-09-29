@@ -40,6 +40,7 @@
     RUN         ln -s /usr/bin/nodejs /usr/bin/node
     RUN         jupyter labextension install @jupyter-widgets/jupyterlab-manager
     RUN         jupyter labextension install @jupyterlab/toc
+    ## For converting notebook to pdf
     RUN         apt-get -y install pandoc
     RUN         apt-get -y install texlive-xetex
 
