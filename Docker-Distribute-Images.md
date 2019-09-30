@@ -39,9 +39,6 @@
     RUN         apt-get -y install nodejs npm
     RUN         jupyter labextension install @jupyter-widgets/jupyterlab-manager
     RUN         jupyter labextension install @jupyterlab/toc
-    ## For converting notebook to pdf
-    RUN         apt-get -y install pandoc
-    RUN         apt-get -y install texlive-xetex
 
     # 3. Install Packages for Data Science
     RUN         pip3 install numpy
@@ -104,3 +101,10 @@
 # 3. 그 외 (Docker 이미지 확인, 삭제 등)
 
 [링크](https://brunch.co.kr/@hopeless/10)
+
+
+
+
+    ## For converting notebook to pdf
+    RUN         apt-get -y install pandoc
+    RUN         apt-get -y install texlive-xetex
