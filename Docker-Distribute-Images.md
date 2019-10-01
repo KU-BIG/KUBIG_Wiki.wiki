@@ -55,6 +55,8 @@
     RUN         pip3 install catboost
     RUN         pip3 install lightgbm
     RUN         pip3 install torch==1.2.0+cpu torchvision==0.4.0+cpu -f https://download.pytorch.org/whl/torch_stable.html
+    RUN         pip3 install keras
+    RUN         pip3 install tensorflow
 
     # 5. Install Packages (GPU Build)
 
