@@ -1,7 +1,7 @@
 # KUBIG Wiki
 
 자유롭게 수정, 공유할 수 있는 위키입니다.  
-어떠한 내용이든 삽질한 기록을 남겨서 다음 사람이 삽질하지 않게 도와주세요ㅠㅠ!
+**어떠한 내용이든 삽질한 기록을 남겨서 다음 사람이 삽질하지 않게 도와주세요ㅠㅠ!**
 * [위키 작성 가이드](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Wiki-Guide)
 * [마크다운 작성 가이드](https://github.com/TeamCrazyPerformance/tcpsite/wiki/Wiki-사용법)
 * [KUBIG Templates](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Templates)
