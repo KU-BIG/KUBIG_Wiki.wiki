@@ -6,3 +6,4 @@
 
 # Archiving
 * [SettingwithCopyWarning](https://www.dataquest.io/blog/settingwithcopywarning/)
+* [Ensembling with StackNet](https://www.kaggle.com/carlolepelaars/ensembling-with-stacknet)
