@@ -24,6 +24,10 @@ Compute Engine -> VM 인스턴스 -> 인스턴스 체크 -> 시작
 
     ssh -L 9999:localhost:9999 -i C:\.ssh\rsa-gcp-key -o ServerAliveInterval=15 -o ServerAliveCountMax=3 hyeon95y@12.34.56.789
 
+## c) 접속이 안될 때
+
+[How can i get rid of " WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED! "](https://www.digitalocean.com/community/questions/how-can-i-get-rid-of-warning-remote-host-identification-has-changed)
+
 # 3. Docker 실행
 
     
