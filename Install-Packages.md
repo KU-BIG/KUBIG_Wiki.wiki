@@ -1,3 +1,7 @@
+# 0. Jupyter Lab에서 바로 설치하는 방법
+
+- [link](https://oolaf.tistory.com/115)
+
 
 # 1. Jupyter Lab이 실행중일 경우 종료
 
