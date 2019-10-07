@@ -7,3 +7,4 @@
 # Archiving
 * [SettingwithCopyWarning](https://www.dataquest.io/blog/settingwithcopywarning/)
 * [Ensembling with StackNet](https://www.kaggle.com/carlolepelaars/ensembling-with-stacknet)
+* [제대로 효과내는 데이터 시각화 전략](https://www.hbrkorea.com/magazine/article/view/6_1/page/1/article_no/779)
