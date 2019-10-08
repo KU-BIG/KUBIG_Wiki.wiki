@@ -50,3 +50,13 @@ scp에서는 도커를 배제하고 서버-로컬 간에서만 파일이 왔다�
 로컬에서 실행
 
 # 3. rsync 이용하여 폴더 동기화
+
+[rsync 자주 사용되는 명령어(옵션)](https://cipleme.tistory.com/25)
+
+
+    rsync -avhrz --rsh='[ssh 키 위치]' [보내는 파일] [id]@[ip]:~
+
+예시)
+
+    rsync -avhrz --rsh='ssh -i ~/.ssh/rsa-gcp-key' /Users/hyeonwooyoo/Documents/gcp/Chicken_Algorithm hyeon95y@104.154.223.135:~
+
