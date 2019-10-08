@@ -4,17 +4,31 @@
 - 현재 테스트 중이기 때문에 발견되지 않은 이슈가 있을수 있습니다
     - ipywidgets 제대로 동작하지 않음
 
+## nvidia-docker2 설치
+
+- 링크 참고
+- [How to setup Docker and Nvidia-Docker 2.0 on Ubuntu 18.04](https://cnvrg.io/how-to-setup-docker-and-nvidia-docker-2-0-on-ubuntu-18-04/)
+
+
+
+## Run kubig:gpu Container
+
+    sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu
+
+
 ## Reference
 
 [How to setup Docker and Nvidia-Docker 2.0 on Ubuntu 18.04](https://cnvrg.io/how-to-setup-docker-and-nvidia-docker-2-0-on-ubuntu-18-04/)
 
 [After pip 10 upgrade on pyenv "ImportError: cannot import name 'main'"](https://github.com/pypa/pip/issues/5240)
 
+
+
+----
+
+
 ## Run nvidia Container
 
+- 이미지를 새로 만들고 싶을때, 이 이미지로부터 설치하여 commit
+
     sudo docker run --runtime=nvidia -it --rm nvidia/cuda:9.0-base
-
-
-## Run kubig:gpu Container
-
-    sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu
