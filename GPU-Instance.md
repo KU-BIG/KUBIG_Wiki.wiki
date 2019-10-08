@@ -5,7 +5,7 @@
 
 ## Run nvidia Container
 
-    docker run --runtime=nvidia -it --rm nvidia/cuda:9.0-base
+    sudo docker run --runtime=nvidia -it --rm nvidia/cuda:9.0-base
 
 
 ## Run kubig:gpu Container
