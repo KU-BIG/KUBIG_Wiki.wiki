@@ -1,3 +1,9 @@
+## hyeon95y/kubig:gpu
+
+- hyeon95y/kubig:cpu 에 비해 이미지 사이즈가 크기 때문에, 충분한 용량의 인스턴스를 만들 것을 권장합니다
+- 현재 테스트 중이기 때문에 발견되지 않은 이슈가 있을수 있습니다
+    - ipywidgets 제대로 동작하지 않음
+
 ## Reference
 
 [How to setup Docker and Nvidia-Docker 2.0 on Ubuntu 18.04](https://cnvrg.io/how-to-setup-docker-and-nvidia-docker-2-0-on-ubuntu-18-04/)
