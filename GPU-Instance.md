@@ -8,6 +8,6 @@
     docker run --runtime=nvidia -it --rm nvidia/cuda:9.0-base
 
 
-## Run kubig:cpu Container
+## Run kubig:gpu Container
 
     sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu
