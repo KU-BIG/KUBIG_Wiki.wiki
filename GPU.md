@@ -7,5 +7,5 @@
 - 396 설치하면 안됨
 ```
 
-
+[cuda 10.1](https://github.com/NVIDIA/nvidia-docker/wiki/CUDA)
 ```
