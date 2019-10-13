@@ -1,6 +1,6 @@
 ## Reference
 
-[nvidia-docker github](https://github.com/nvidia/nvidia-docker/wiki/Installation-(version-2.0))
+[nvidia-docker 설치](https://cnvrg.io/how-to-setup-docker-and-nvidia-docker-2-0-on-ubuntu-18-04/)
 
 
 [nvidia-410 설치](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
