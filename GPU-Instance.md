@@ -63,4 +63,4 @@ $ sudo apt-get remove nvidia -384 ; sudo apt-get install nvidia-384
 
 - 이미지를 새로 만들고 싶을때, 이 이미지로부터 설치하여 commit
 
-$ sudo docker run --runtime=nvidia -it --rm nvidia/cuda:9.0-base
+    $ sudo docker run --runtime=nvidia -it --rm nvidia/cuda:9.0-base
