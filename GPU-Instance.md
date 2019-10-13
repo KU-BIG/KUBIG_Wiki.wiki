@@ -45,7 +45,7 @@ $ sudo apt-get remove nvidia -384 ; sudo apt-get install nvidia-384
 
 ## Run kubig:gpu Container
 
-    sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu
+    $ sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu
 
 
 ## References
