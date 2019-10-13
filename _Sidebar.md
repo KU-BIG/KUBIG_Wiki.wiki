@@ -22,7 +22,7 @@
 
 
 1-1. [CPU]
-1-2. [GPU](https://github.com/KU-BIG/KUBIG_Wiki/GPU)
+1-2. [GPU](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GPU)
 
 
 
