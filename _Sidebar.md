@@ -20,7 +20,7 @@
 ### GCP Setup Guide
 1-1. [VM 인스턴스 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
 
-1-2. [VM 인스턴스 생성 (GPU)](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GPU-Instance)
+
 
 2. [Docker 설치, 이미지 내려받기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Setup-Guide)
 3. [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/How-To-Use)
@@ -57,6 +57,7 @@
 ----
 ### Draft
 
+* 1-2. [VM 인스턴스 생성 (GPU)](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GPU-Instance)
 * [Kaggle API](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Kaggle_API)
 * [Windows SSH Key 생성](https://github.com/KU-BIG/KUBIG_Wiki/wiki/SSH_Key_for_Windows)
 * [새 우분투에 패키지 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
