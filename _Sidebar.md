@@ -18,7 +18,11 @@
 
 ----
 ### GCP Setup Guide
-1-1. [VM 인스턴스 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
+1. [VM 인스턴스 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
+
+
+1-1. [CPU]
+1-2. [GPU](https://github.com/KU-BIG/KUBIG_Wiki/GPU)
 
 
 
