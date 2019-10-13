@@ -40,12 +40,17 @@ $ sudo apt-get update
     
 $ sudo apt-get install -y nvidia-docker2
 $ sudo pkill -SIGHUP dockerd
-$ sudo apt-get remove nvidia -384 ; sudo apt-get install nvidia-384
 ```
+
+## nvidia-driver-410 설치
+
+- [링크](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux) 참고
+- sudo apt install nvidia-410이 아닌
+- sudo apt install nvidia-driver-410 으로 해야 설치됨
 
 ## Run kubig:gpu Container
 
-    $ sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu
+    $ sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu10.1
 
 
 ## References
