@@ -21,12 +21,15 @@
 1. [VM 인스턴스 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
 
 
-1-1. [CPU]
-1-2. [GPU](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GPU)
+
 
 
 
 2. [Docker 설치, 이미지 내려받기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Setup-Guide)
+
+2-1. [CPU](https://github.com/KU-BIG/KUBIG_Wiki/wiki/CPU)
+2-2. [GPU](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GPU)
+
 3. [사용하기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/How-To-Use)
 4. [파일 전송 및 가져오기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Manage-Files)
 
