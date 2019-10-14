@@ -68,3 +68,4 @@
 * [Kaggle API](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Kaggle_API)
 * [Windows SSH Key 생성](https://github.com/KU-BIG/KUBIG_Wiki/wiki/SSH_Key_for_Windows)
 * [새 우분투에 패키지 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Server-Setup-Guide)
+* [노트북을 끄더라도 계속 트레이닝 시키기](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Screen)
