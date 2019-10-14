@@ -51,7 +51,10 @@ $ sudo apt install -y nvidia-driver-410
 $ sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu10.1
 ```
 
-
+## Get Original Image to set manually
+```
+sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home nvidia/cuda:10.1-base
+```
 
 ## References
 
