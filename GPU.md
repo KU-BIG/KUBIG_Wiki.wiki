@@ -1,11 +1,45 @@
 ## Reference
 
-[nvidia-docker 설치](https://cnvrg.io/how-to-setup-docker-and-nvidia-docker-2-0-on-ubuntu-18-04/)
-
-
-[nvidia-410 설치](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
+- [nvidia-docker 설치](https://cnvrg.io/how-to-setup-docker-and-nvidia-docker-2-0-on-ubuntu-18-04/)
+- [nvidia-410 설치](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
 - 396 설치하면 안됨
+- [cuda 10.1](https://github.com/NVIDIA/nvidia-docker/wiki/CUDA)
+
+```
+$ sudo apt-get update
+$ sudo apt-get -y upgrade
+$ sudo apt-get -y install apt-transport-https ca-certificates curl software-properties-common
+$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+$ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+
+$ sudo apt-get update
+$ sudo apt-get -y install docker-ce
 ```
 
-[cuda 10.1](https://github.com/NVIDIA/nvidia-docker/wiki/CUDA)
+docker를 sudo 권한 없이 사용하기 위해 권한 설정
 ```
+$ sudo usermod -aG docker [Username]
+```
+예시
+```
+$ sudo usermod -aG docker hyeon95y
+```
+
+```
+$ curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
+ sudo apt-key add -
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
+ sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+$ sudo apt-get update
+$ sudo apt-get install -y nvidia-docker2
+$ sudo pkill -SIGHUP dockerd
+```
+
+nvidia driver 설치
+```
+$ sudo add-apt-repository ppa:graphics-drivers/ppa
+$ sudo apt update
+$ sudo apt install -y nvidia-driver-410
+```
+
