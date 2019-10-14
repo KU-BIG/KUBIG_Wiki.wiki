@@ -16,10 +16,14 @@ GCP Server는 Ubuntu 18.04이므로, **a) Docker 설치 - 1) Ubuntu 18.04** 의 
 
 - 앞의 GCP 세팅을 따라오셨다면 해당 운영체제는 Ubuntu 18.04 입니다.
 
+# 3. Instance Type에 맞게 도커 설치
+- [CPU Instance](https://github.com/KU-BIG/KUBIG_Wiki/wiki/CPU)
+- [GPU Instance](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GPU)
+
 
 
 ----
-
+# 4. Troubleshooting
 #### Error : port is already allocated.  
 Docker 설치 도중 네트워크가 끊겨져 docker 설치에 오류가 나게 되면서 다음과 같은 문제가 발생했습니다.  
 <p align="center">
