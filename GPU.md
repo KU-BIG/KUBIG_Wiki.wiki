@@ -53,7 +53,7 @@ $ sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kub
 
 ## Get Original Image to set manually
 ```
-sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home nvidia/cuda:10.1-base
+$ sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home nvidia/cuda:10.1-base
 ```
 
 ## References
