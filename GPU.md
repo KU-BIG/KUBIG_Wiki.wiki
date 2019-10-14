@@ -1,8 +1,7 @@
 ## Reference
 
 - [nvidia-docker 설치](https://cnvrg.io/how-to-setup-docker-and-nvidia-docker-2-0-on-ubuntu-18-04/)
-- [nvidia-410 설치](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
-- 396 설치하면 안됨
+- [nvidia-410 설치 (396 설치하면 안됨)](https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-18-04-bionic-beaver-linux)
 - [cuda 10.1](https://github.com/NVIDIA/nvidia-docker/wiki/CUDA)
 
 ```
@@ -43,3 +42,9 @@ $ sudo apt update
 $ sudo apt install -y nvidia-driver-410
 ```
 
+사용하기
+```
+$ sudo docker run --runtime=nvidia -it --rm -p 9999:9999 -v ~:/home hyeon95y/kubig:gpu10.1
+```
+- 서버 : Ubuntu 18.04, nvidia-driver-410
+- 도커 이미지 : CUDA 10.1
