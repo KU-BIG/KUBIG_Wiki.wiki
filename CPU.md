@@ -1,3 +1,8 @@
+## Specification
+- 서버 : Ubuntu 18.04
+- 도커 이미지 : Ubuntu 18.04, Python 3.6.8
+- 아래 명령어를 서버에 접속한뒤 실행하시면 됩니다
+
 ## a) Docker 설치
 
 ### 1) Ubuntu 18.04
