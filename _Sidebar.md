@@ -15,7 +15,7 @@
 * [패키지 추가로 설치](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Install-Packages)
 * [GitHub 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/GitHub-Guide)
 * [Docker 이미지 생성하여 배포](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Docker-Distribute-Images)
-
+* [matplotlib 한글폰트 사용](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Matplotlib-korean-font)
 ----
 ### GCP Setup Guide
 1. [VM 인스턴스 생성, 접속](https://github.com/KU-BIG/KUBIG_Wiki/wiki/Google-Cloud-Platform-(GCP)-Setup-Guide)
