@@ -47,6 +47,7 @@ $ sudo add-apt-repository ppa:graphics-drivers/ppa
 $ sudo apt update
 $ sudo apt install -y nvidia-driver-410
 ```
+- nvidia driver가 설치되고 나면 서버를 reboot 해줍니다
 
 ## Run Docker Image (hyeon95y/kubig:gpu10.1)
 ```
