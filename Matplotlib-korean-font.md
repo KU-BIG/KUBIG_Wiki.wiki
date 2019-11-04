@@ -6,6 +6,7 @@
 $ sudo apt-get install fonts-nanum*
 $ sudo fc-cache -fv
 ```
+- hyeon95y/kubig:cpu 도커 이미지에는 이미 나눔글꼴이 설치되어 있습니다
 
 아래와 같이 matplotlib에서 NanumGothic을 사용하도록 설정
 
