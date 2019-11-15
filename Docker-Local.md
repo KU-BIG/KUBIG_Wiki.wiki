@@ -86,7 +86,7 @@
 
 예시
 
-    docker run -it -p 9999:9999 -v C:\docker:/home hyeon95y/kubig:cpu
+    docker run -it -p 9999:9999 -v C:/home hyeon95y/kubig:cpu
     cd home
 
 
