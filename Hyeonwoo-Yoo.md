@@ -11,3 +11,4 @@
 * [Ensembling with StackNet](https://www.kaggle.com/carlolepelaars/ensembling-with-stacknet)
 * [제대로 효과내는 데이터 시각화 전략](https://www.hbrkorea.com/magazine/article/view/6_1/page/1/article_no/779)
 * [.gitignore 사용법](https://gbsb.tistory.com/11)
+* [jupyter export without code block](https://stackoverflow.com/questions/49754862/jupyter-notebook-save-to-pdf-without-code)
