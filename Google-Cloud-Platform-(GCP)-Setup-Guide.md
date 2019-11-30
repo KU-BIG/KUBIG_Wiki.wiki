@@ -28,6 +28,8 @@
 
 을 1로 상향 요청해야합니다. 저걸 올리지 않으면 K80의 할당량이 1이어도 GPU 인스턴스가 만들어지지 않습니다.
 
+[GPUs (all regions) 상향 요청하기](https://stackoverflow.com/questions/53415180/gcp-error-quota-gpus-all-regions-exceeded-limit-0-0-globally)
+
 
 ## a) CPU 서버
 - VM 인스턴트를 만들때 GPU 부분을 건너뛰어도 됩니다
